@@ -1,0 +1,26 @@
+{
+  "name": "智能学习功课桌 · Smart Study Desk",
+  "short_name": "智能功课桌",
+  "description": "专为马来西亚华小高年级（SJKC 4-6年级 · UASA备考）打造的离线护眼移动学习功课桌",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5EE",
+  "theme_color": "#3C6E60",
+  "lang": "zh-Hans",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
