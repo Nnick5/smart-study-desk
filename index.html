@@ -1,0 +1,4914 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="专为马来西亚华小高年级（SJKC 4-6年级 · UASA备考）打造的单文件离线移动学习功课桌：番茄专注钟、功课打卡、三语听写朗读、算式历史计算器、数学科学单位换算、触屏草稿纸与2分钟速算闯关。">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="智能功课桌">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#F7F5EE" id="meta-theme-color">
+  <link rel="apple-touch-icon" sizes="180x180" id="app-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAJgklEQVR4nOzdbYwdVRkH8Gde9r3dl2K3blca0i2VWNpuqQQMRULBVKsbszFBEoKQSDDKi9EvRhI/6ieiieAHJUGjkogJYEAh2IZGCFaRUtQCuri2UOz2Jd3itm67986Z8ZnZFBKyT/fOzJkzZ2b/v7Sbpje7vZ3znzPnnHnOXH/bvbcTwEJcAhAgHCBCOECEcIAI4QARwgEihANECAeIEA4QIRwgQjhAhHCACOEAEcIBIoQDRD6VKooix3Ud13HIcZIvdP5PtJRE8ZHgL8kReU8YxkeiPCWEIwmE47iemyAg8YwIE1GoojAyHxSj4YgPgBdnotwTokLOnz9+0o+EkVJxB2OKqXDEqfC5syDIJDmtPPK8UIUqCOILUfFMhMPzff6foa/Qgk8wx2vnLiQIgqIPaYHh4P7Pb0Ms9OPjyUe13fOUUmEzKG7sXlQ4uBv029swtiiUlwzgVLNZ0ECkkEEAz0699nYkw4B4LMKHuphJn/4fyhdFv60NuTCGDzUf8CIG+5p/oss9nd9GYBwfdj74pJXOcMSTLb/kJdelbH5WSPpoCwdf9nwko2zcBBrHH5p+EA+L2nA1sYLHyweapgJ6woERqD34Do2uE1VDOPitYNZqFUdTR543HA7urFopvruZu13yfj9f4QislL9pcoWD5ydLrSqnQrhpcq585AuH7lUX0Mv1SwoH/8PoNCwXdx458pExHEntCUYbFRA3U9a5ZNZwoKarOjLfk8v6bZi+Vkfmxsp4aXAchKMyMjdWlnA41kxSBpYt7+tZ1tvdXcUl2jPnzk4e+Q8ZwU0WKUUpZQlHuTPYS1YNffLyTVtG1m9eO0IVd3Zu7gdP/Hr3q/uoYG5ScEopZQpHSadpf8/yO3eO7bjiytrcyunq6Ljv5ltnG40/vv53KhI3meKDlrLUNHU4HLechhm76pqvfu7znW3tVDv3jI0XHY6YgXCQ8fXyno7Ob910y7YNG6mmVg2sGFpx0dT0SSqSk34jVOpxrOEunbuK7995d42TMW+wf4AKlqHh0vccBsPBV8rv3nbHpcMfIcjPQDhM9hxfvG77lnXrCXRwjISDzFjZ1/+lG3YQaJKh4ey9rNw9Nt5xwbnJif+eevnNicmpI4eOTakwJOutGxq+a2ycymKi5zAyWxns67/28s3Sq1EU/WbvCw8989tzzQZBazI0nKW33bePbr3Aq9/5xcMmFgaWPEvDcd1Gsdt4/MU/IBlm2BgOvsW8fvjiBV/iscXDv3+awAgbw/Gh3l5p3nXg0MHZuTkCI2wMx0W9fdJLe984QGCKjeFolx/iMHHkMIEpFSsSNvicRcDjrUGGcIAI4QARwgEihANE9dzSOLJ6eFlnF5licpOBSXULx42jW78xflNXRweZZWyTgUm1Csc1Gzbed/OtVIb5TQZnm40XX6vPTcFajTnuGfsClar0N6BXfcJx8crBwf5+KhW/AX4bVBeYrYCoPuE4fOL47Nw5KhUPS/ltUF3Uqud44MnHqVQ/fPIxqpFazVae3feSUgpTWV3qts7BzcO/sAimRT1XSGvZVOZhtgIihANECAeIEA4QIRwgQjhAhHCACJVgi6jrAlcrUAm2uFoujbcClWCLq2WVVytQCWbFD7cTKsFaVbMqr1ZgtgIiVIK1qmZVXq1AJViralbl1QpUgi0OU9ma0F4JhkWwukElmBaYrYAI4QARwgEihANECAeIEA4QIRwgQjhAhHCACOEAEcIBIoQDRAgHiBAOECEcIKp2PcfA8t6+7p7e7m7H2Keo57BuaJgqpXrh6Oro2Paxjds3X7H10o/6nkdQmIqF47YbPn3ZmjWdF/yMe9ClYuEYHVlHYAoGpCCqZ4Fx5URWfiYqwmEFO2dbuKyACOEAUYUvK1PTJ/dPvvnvqSNvnTgWKEXW40Wwu8bGqToqGQ6OwqPPP/fz3c82VUBQmEqG45sPPXjg0EGCglUvHI/s2YVkmFGxcLx9/NhPdz1DYETFwvG7l/aGYUhgRMXCcWLmXQJTKhaOmdlZAlNsXAR798wZ6aVLBj9MYIqNPcfJ0zPSSyOrK1ZMVWk29hxnzs42g4VXt67dsKm3u4fACEvvrfzzncML/v2yrq6v7BwjMMLScDx/4FXppc98/OrNa1EPZoKl4Xjhgp9PcP8dX/vyjs+2eShGKVbq4xtR5FDhlSnHTk3v+dv+6zdtWfBVz3Vvuf5TN45u3fevCb4re+j4UVWFlbFytyZww1FK6U++KCIjZUs/euqJT1y2obNdLDRfNbBi55VXE7QofSVi6suKsWLH6dMzDz5V4LPMl5oMDZd+zGGwFPbpv/xp1/6XCbQw0XOQ0Trp+x/71cQ7bxPklqHh7L2szOPVsK//+IE//+N1qrVpeVFYl7pdVubNNZvf/tlPHtmzm2rK0Mf8pG84b81Vo6m+gf8Nzy9hgWH/5MTeN15bO7R6ZV+BH+RWiu89+su3jh+lgqkgdb1t+nBwb+O5pWzC4RtyPER9ZXKCO+E2369BSrhT5EHVc399hQoWRWGoUi8FOdvuvZ1Scn3fs+PZB9V6PscHzMz+7+DRKTJCKRWm7zmyXCBCpSwJx6nTM6eKH8rVQJhpX0+meyvxtl8bN/7CguLGyjSNyHjjLazCDjOYl7mxMocDJeCVEWVtrKy37KNIofOoAqWCzA//yF7PwZ0Vxh2W4wYKg+zncI5iH547Yx+z3XIODXNVgnEqMW2xVtJt5Dp785YJ5um1oFAqyNuv5w4HL71h86p9wiiMcs8YNBQYq2YTFxer8PRENZqUm57qcy1vBbSIktOVdNATDo5q0EQ+rBB35JpqbrTtW+F7wkGAmW3JuAkifUNAnZuaeAQUBE2MPkoRxcloRlqXrTXveONl/GR8CkbNjzMi3Te89G+HjK8vjYadD/OupWRu0ogKWFAoZq8sj08bDax/GBAWeSoWWCrMb9r1PM/3q1jDZz9eW+IpgApUcYe3wHDwm44vMXMN1/dcjgiBHkksVHzjwin24xaK32TgJEvsSnE+4rJ1Qkiyi2PBmsmSQfEH0twOFO4DQ+XwdYZ/IyBpRclKQVxgZXCkb3Z7Eo+reaEsaDou45SgI1lEXBkc39lUyWTE9LEq5eE4TnzLMOSUJAMTN94iNX/t5C/J0z+W3BA2KeePnPMf5xXN40C830+UcETKfnJSPElHuaGl8ElNIEI4QIRwgAjhABHCASKEA0QIB4gQDhAhHCBCOECEcIAI4QARwgEihANECAeI/g8AAP//EZ6sKwAAAAZJREFUAwDJBEf+XxNk5wAAAABJRU5ErkJggg==">
+  <link rel="icon" type="image/png" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAJgklEQVR4nOzdbYwdVRkH8Gde9r3dl2K3blca0i2VWNpuqQQMRULBVKsbszFBEoKQSDDKi9EvRhI/6ieiieAHJUGjkogJYEAh2IZGCFaRUtQCuri2UOz2Jd3itm67986Z8ZnZFBKyT/fOzJkzZ2b/v7Sbpje7vZ3znzPnnHnOXH/bvbcTwEJcAhAgHCBCOECEcIAI4QARwgEihANECAeIEA4QIRwgQjhAhHCACOEAEcIBIoQDRD6VKooix3Ud13HIcZIvdP5PtJRE8ZHgL8kReU8YxkeiPCWEIwmE47iemyAg8YwIE1GoojAyHxSj4YgPgBdnotwTokLOnz9+0o+EkVJxB2OKqXDEqfC5syDIJDmtPPK8UIUqCOILUfFMhMPzff6foa/Qgk8wx2vnLiQIgqIPaYHh4P7Pb0Ms9OPjyUe13fOUUmEzKG7sXlQ4uBv029swtiiUlwzgVLNZ0ECkkEEAz0699nYkw4B4LMKHuphJn/4fyhdFv60NuTCGDzUf8CIG+5p/oss9nd9GYBwfdj74pJXOcMSTLb/kJdelbH5WSPpoCwdf9nwko2zcBBrHH5p+EA+L2nA1sYLHyweapgJ6woERqD34Do2uE1VDOPitYNZqFUdTR543HA7urFopvruZu13yfj9f4QislL9pcoWD5ydLrSqnQrhpcq585AuH7lUX0Mv1SwoH/8PoNCwXdx458pExHEntCUYbFRA3U9a5ZNZwoKarOjLfk8v6bZi+Vkfmxsp4aXAchKMyMjdWlnA41kxSBpYt7+tZ1tvdXcUl2jPnzk4e+Q8ZwU0WKUUpZQlHuTPYS1YNffLyTVtG1m9eO0IVd3Zu7gdP/Hr3q/uoYG5ScEopZQpHSadpf8/yO3eO7bjiytrcyunq6Ljv5ltnG40/vv53KhI3meKDlrLUNHU4HLechhm76pqvfu7znW3tVDv3jI0XHY6YgXCQ8fXyno7Ob910y7YNG6mmVg2sGFpx0dT0SSqSk34jVOpxrOEunbuK7995d42TMW+wf4AKlqHh0vccBsPBV8rv3nbHpcMfIcjPQDhM9hxfvG77lnXrCXRwjISDzFjZ1/+lG3YQaJKh4ey9rNw9Nt5xwbnJif+eevnNicmpI4eOTakwJOutGxq+a2ycymKi5zAyWxns67/28s3Sq1EU/WbvCw8989tzzQZBazI0nKW33bePbr3Aq9/5xcMmFgaWPEvDcd1Gsdt4/MU/IBlm2BgOvsW8fvjiBV/iscXDv3+awAgbw/Gh3l5p3nXg0MHZuTkCI2wMx0W9fdJLe984QGCKjeFolx/iMHHkMIEpFSsSNvicRcDjrUGGcIAI4QARwgEihANE9dzSOLJ6eFlnF5licpOBSXULx42jW78xflNXRweZZWyTgUm1Csc1Gzbed/OtVIb5TQZnm40XX6vPTcFajTnuGfsClar0N6BXfcJx8crBwf5+KhW/AX4bVBeYrYCoPuE4fOL47Nw5KhUPS/ltUF3Uqud44MnHqVQ/fPIxqpFazVae3feSUgpTWV3qts7BzcO/sAimRT1XSGvZVOZhtgIihANECAeIEA4QIRwgQjhAhHCACJVgi6jrAlcrUAm2uFoujbcClWCLq2WVVytQCWbFD7cTKsFaVbMqr1ZgtgIiVIK1qmZVXq1AJViralbl1QpUgi0OU9ma0F4JhkWwukElmBaYrYAI4QARwgEihANECAeIEA4QIRwgQjhAhHCACOEAEcIBIoQDRAgHiBAOECEcIKp2PcfA8t6+7p7e7m7H2Keo57BuaJgqpXrh6Oro2Paxjds3X7H10o/6nkdQmIqF47YbPn3ZmjWdF/yMe9ClYuEYHVlHYAoGpCCqZ4Fx5URWfiYqwmEFO2dbuKyACOEAUYUvK1PTJ/dPvvnvqSNvnTgWKEXW40Wwu8bGqToqGQ6OwqPPP/fz3c82VUBQmEqG45sPPXjg0EGCglUvHI/s2YVkmFGxcLx9/NhPdz1DYETFwvG7l/aGYUhgRMXCcWLmXQJTKhaOmdlZAlNsXAR798wZ6aVLBj9MYIqNPcfJ0zPSSyOrK1ZMVWk29hxnzs42g4VXt67dsKm3u4fACEvvrfzzncML/v2yrq6v7BwjMMLScDx/4FXppc98/OrNa1EPZoKl4Xjhgp9PcP8dX/vyjs+2eShGKVbq4xtR5FDhlSnHTk3v+dv+6zdtWfBVz3Vvuf5TN45u3fevCb4re+j4UVWFlbFytyZww1FK6U++KCIjZUs/euqJT1y2obNdLDRfNbBi55VXE7QofSVi6suKsWLH6dMzDz5V4LPMl5oMDZd+zGGwFPbpv/xp1/6XCbQw0XOQ0Trp+x/71cQ7bxPklqHh7L2szOPVsK//+IE//+N1qrVpeVFYl7pdVubNNZvf/tlPHtmzm2rK0Mf8pG84b81Vo6m+gf8Nzy9hgWH/5MTeN15bO7R6ZV+BH+RWiu89+su3jh+lgqkgdb1t+nBwb+O5pWzC4RtyPER9ZXKCO+E2369BSrhT5EHVc399hQoWRWGoUi8FOdvuvZ1Scn3fs+PZB9V6PscHzMz+7+DRKTJCKRWm7zmyXCBCpSwJx6nTM6eKH8rVQJhpX0+meyvxtl8bN/7CguLGyjSNyHjjLazCDjOYl7mxMocDJeCVEWVtrKy37KNIofOoAqWCzA//yF7PwZ0Vxh2W4wYKg+zncI5iH547Yx+z3XIODXNVgnEqMW2xVtJt5Dp785YJ5um1oFAqyNuv5w4HL71h86p9wiiMcs8YNBQYq2YTFxer8PRENZqUm57qcy1vBbSIktOVdNATDo5q0EQ+rBB35JpqbrTtW+F7wkGAmW3JuAkifUNAnZuaeAQUBE2MPkoRxcloRlqXrTXveONl/GR8CkbNjzMi3Te89G+HjK8vjYadD/OupWRu0ogKWFAoZq8sj08bDax/GBAWeSoWWCrMb9r1PM/3q1jDZz9eW+IpgApUcYe3wHDwm44vMXMN1/dcjgiBHkksVHzjwin24xaK32TgJEvsSnE+4rJ1Qkiyi2PBmsmSQfEH0twOFO4DQ+XwdYZ/IyBpRclKQVxgZXCkb3Z7Eo+reaEsaDou45SgI1lEXBkc39lUyWTE9LEq5eE4TnzLMOSUJAMTN94iNX/t5C/J0z+W3BA2KeePnPMf5xXN40C830+UcETKfnJSPElHuaGl8ElNIEI4QIRwgAjhABHCASKEA0QIB4gQDhAhHCBCOECEcIAI4QARwgEihANECAeI/g8AAP//EZ6sKwAAAAZJREFUAwDJBEf+XxNk5wAAAABJRU5ErkJggg==">
+  <link rel="manifest" href="./manifest.json">
+  <title>智能学习功课桌 · Smart Study Desk (SJKC UASA)</title>
+  <style>
+    /* ==========================================================================
+       1. Design Tokens & 3 Eye-Care Themes (Paper / Dark / Bean-Green)
+       ========================================================================== */
+    :root {
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Menlo", Consolas, monospace;
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+
+      --tap-min: 44px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --dur-fast: 150ms;
+      --dur-med: 220ms;
+
+      /* Safe area */
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --nav-height: 66px;
+    }
+
+    /* Theme 1: 护眼暖米纸张 (Default) */
+    [data-theme="paper"] {
+      --bg-outer: #E9E5D8;
+      --bg-app: #F7F5EE;
+      --bg-surface: #FFFDF7;
+      --bg-subtle: #EFECE1;
+      --bg-elevated: #FFFFFF;
+      --bg-nav: rgba(255, 253, 247, 0.94);
+
+      --text-primary: #2B302D;
+      --text-secondary: #58605B;
+      --text-muted: #6C746F;
+      --text-inverse: #FFFDF7;
+
+      --border: #E2DDC9;
+      --border-strong: #CEC7AE;
+
+      --accent: #3C6E60;
+      --accent-hover: #325C50;
+      --accent-soft: #E5F0EB;
+      --accent-ink: #254D42;
+
+      /* Morandi Palette for Cards & Subjects */
+      --m-sage-bg: #E7F0EA;
+      --m-sage-ink: #295244;
+      --m-terra-bg: #F6EAE2;
+      --m-terra-ink: #864328;
+      --m-blue-bg: #E6EFF6;
+      --m-blue-ink: #285175;
+      --m-ochre-bg: #F5EEDD;
+      --m-ochre-ink: #755318;
+      --m-rose-bg: #F4E8EA;
+      --m-rose-ink: #7D3B46;
+      --m-slate-bg: #ECEBF5;
+      --m-slate-ink: #464270;
+
+      --danger: #B93E3E;
+      --danger-soft: #FBEAEA;
+      --success: #2F6E4E;
+      --success-soft: #E4F3EA;
+      --warn: #9A6416;
+      --warn-soft: #FAF1DE;
+
+      --shadow-sm: 0 1px 3px rgba(43, 48, 45, 0.06);
+      --shadow-md: 0 6px 18px rgba(43, 48, 45, 0.08);
+      --shadow-shell: 0 16px 48px rgba(43, 48, 45, 0.14);
+
+      /* Scratchpad Canvas Surface */
+      --canvas-bg: #FFFDF6;
+      --canvas-grid: rgba(120, 134, 126, 0.22);
+      --canvas-tianzi-outer: rgba(186, 114, 102, 0.36);
+      --canvas-tianzi-inner: rgba(186, 114, 102, 0.22);
+    }
+
+    /* Theme 2: 夜间暗黑 (Night Eye-Care) */
+    [data-theme="dark"] {
+      --bg-outer: #0E100F;
+      --bg-app: #171A19;
+      --bg-surface: #212624;
+      --bg-subtle: #2A302D;
+      --bg-elevated: #282F2C;
+      --bg-nav: rgba(33, 38, 36, 0.94);
+
+      --text-primary: #ECEBE3;
+      --text-secondary: #B1B8B3;
+      --text-muted: #8E9791;
+      --text-inverse: #141A17;
+
+      --border: #333B37;
+      --border-strong: #46514C;
+
+      --accent: #73B29E;
+      --accent-hover: #86C2AF;
+      --accent-soft: #22352F;
+      --accent-ink: #A3D9C7;
+
+      --m-sage-bg: #20312B;
+      --m-sage-ink: #9DD0BC;
+      --m-terra-bg: #33251F;
+      --m-terra-ink: #E5AA8E;
+      --m-blue-bg: #1F2B36;
+      --m-blue-ink: #9BC4E6;
+      --m-ochre-bg: #322B1E;
+      --m-ochre-ink: #E2C585;
+      --m-rose-bg: #342327;
+      --m-rose-ink: #E5A3AF;
+      --m-slate-bg: #272736;
+      --m-slate-ink: #B7B4E3;
+
+      --danger: #E67676;
+      --danger-soft: #3B2222;
+      --success: #79C79E;
+      --success-soft: #1F3529;
+      --warn: #E2B86A;
+      --warn-soft: #362C1B;
+
+      --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 8px 22px rgba(0, 0, 0, 0.36);
+      --shadow-shell: 0 16px 48px rgba(0, 0, 0, 0.55);
+
+      --canvas-bg: #1D2220;
+      --canvas-grid: rgba(165, 185, 175, 0.14);
+      --canvas-tianzi-outer: rgba(215, 145, 135, 0.32);
+      --canvas-tianzi-inner: rgba(215, 145, 135, 0.18);
+    }
+
+    /* Theme 3: 清新豆绿 (Classic Bean-Green Eye-Care) */
+    [data-theme="green"] {
+      --bg-outer: #D0DFB5;
+      --bg-app: #E3EDCD;
+      --bg-surface: #F0F6E4;
+      --bg-subtle: #D8E5BE;
+      --bg-elevated: #F5FAEC;
+      --bg-nav: rgba(240, 246, 228, 0.94);
+
+      --text-primary: #213025;
+      --text-secondary: #465B4B;
+      --text-muted: #5B7160;
+      --text-inverse: #F5FAEC;
+
+      --border: #C3D5A4;
+      --border-strong: #ABC286;
+
+      --accent: #316A4B;
+      --accent-hover: #27573D;
+      --accent-soft: #D3E8D6;
+      --accent-ink: #1F4E35;
+
+      --m-sage-bg: #D5E8D5;
+      --m-sage-ink: #1E4E34;
+      --m-terra-bg: #ECE6D3;
+      --m-terra-ink: #7B4526;
+      --m-blue-bg: #D7E8E9;
+      --m-blue-ink: #225166;
+      --m-ochre-bg: #ECE8CB;
+      --m-ochre-ink: #6D5216;
+      --m-rose-bg: #ECE1DB;
+      --m-rose-ink: #793B43;
+      --m-slate-bg: #DFE4E7;
+      --m-slate-ink: #3D4566;
+
+      --danger: #AE3B3B;
+      --danger-soft: #F3DFDC;
+      --success: #256844;
+      --success-soft: #CFE9D7;
+      --warn: #8B5C12;
+      --warn-soft: #EFE7C8;
+
+      --shadow-sm: 0 1px 3px rgba(33, 48, 37, 0.06);
+      --shadow-md: 0 6px 18px rgba(33, 48, 37, 0.09);
+      --shadow-shell: 0 16px 48px rgba(33, 48, 37, 0.16);
+
+      --canvas-bg: #F3F8E8;
+      --canvas-grid: rgba(65, 102, 74, 0.20);
+      --canvas-tianzi-outer: rgba(164, 105, 86, 0.36);
+      --canvas-tianzi-inner: rgba(164, 105, 86, 0.22);
+    }
+
+    /* ==========================================================================
+       2. Reset & Base Mobile-First Shell
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.5;
+      background-color: var(--bg-outer);
+      color: var(--text-primary);
+      touch-action: manipulation;
+      overscroll-behavior-y: none;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--bg-outer);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      overscroll-behavior-y: none;
+      display: flex;
+      justify-content: center;
+    }
+
+    button, input, textarea, select {
+      font: inherit;
+      color: inherit;
+      touch-action: manipulation;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 2.5px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+      font-feature-settings: "tnum";
+    }
+
+    /* Mobile-first App Container (max 480px centered) */
+    .app-shell {
+      width: 100%;
+      max-width: 480px;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--bg-app);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      transition: background-color var(--dur-med) var(--ease-out), color var(--dur-med) var(--ease-out);
+    }
+
+    @media (min-width: 520px) {
+      body {
+        padding: 16px 12px;
+      }
+      .app-shell {
+        min-height: calc(100dvh - 32px);
+        border-radius: 28px;
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow-shell);
+        overflow: clip;
+      }
+    }
+
+    /* ==========================================================================
+       3. Sticky Top Header & Persistent Mini Focus Bar
+       ========================================================================== */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: var(--bg-nav);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: calc(10px + var(--safe-top)) 14px 10px;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: var(--text-inverse);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 1px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      min-width: var(--tap-min);
+      min-height: var(--tap-min);
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 0 10px;
+      transition: background-color var(--dur-fast), transform var(--dur-fast), border-color var(--dur-fast);
+    }
+
+    .icon-btn:active {
+      transform: scale(0.96);
+    }
+
+    .theme-btn {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0 12px;
+      border-radius: var(--radius-pill);
+    }
+
+    /* Persistent Mini Focus Bar (always visible on sub-views, or when timer running) */
+    .mini-focus-bar {
+      display: none;
+      margin-top: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 6px 8px 6px 12px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mini-focus-bar.visible {
+      display: flex;
+    }
+
+    .mini-focus-progress {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 3px;
+      background: var(--accent);
+      width: 0%;
+      transition: width 300ms linear;
+    }
+
+    .mini-focus-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1;
+      text-align: left;
+      min-height: 44px;
+    }
+
+    .mini-focus-time {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent-ink);
+    }
+
+    .mini-focus-meta {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mini-focus-btn {
+      min-width: 56px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--text-inverse);
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .mini-focus-btn.paused-style {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+
+    /* ==========================================================================
+       4. Main Content & Smooth View Switching
+       ========================================================================== */
+    .app-main {
+      flex: 1;
+      padding: 14px 14px calc(var(--nav-height) + var(--safe-bottom) + 20px);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .view {
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+      animation: viewIn var(--dur-med) var(--ease-out);
+    }
+
+    .view.active {
+      display: flex;
+    }
+
+    @keyframes viewIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Shared Card & Section Primitives */
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .badge-accent {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+
+    /* Shared Buttons & Inputs (>= 44px touch targets) */
+    .btn {
+      min-height: var(--tap-min);
+      padding: 0 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.92rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: transform var(--dur-fast), background-color var(--dur-fast), opacity var(--dur-fast), border-color var(--dur-fast);
+      white-space: nowrap;
+    }
+
+    .btn:active:not(:disabled) {
+      transform: scale(0.97);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--text-inverse);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-danger-soft {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .input-field {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 0.96rem;
+      transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
+    }
+
+    .input-field::placeholder {
+      color: var(--text-muted);
+    }
+
+    .input-field:focus {
+      border-color: var(--accent);
+      outline: none;
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    /* Segmented Tabs / Pills */
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      min-height: var(--tap-min);
+      padding: 0 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast), transform var(--dur-fast);
+    }
+
+    .pill-btn:active {
+      transform: scale(0.96);
+    }
+
+    .pill-btn.active {
+      background: var(--accent);
+      color: var(--text-inverse);
+      border-color: var(--accent);
+    }
+
+    .segmented {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+      gap: 6px;
+      background: var(--bg-subtle);
+      padding: 4px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .segmented-btn {
+      min-height: var(--tap-min);
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color var(--dur-fast), color var(--dur-fast), box-shadow var(--dur-fast);
+    }
+
+    .segmented-btn.active {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ==========================================================================
+       5. HOME VIEW: Focus Hero Widget + Desktop Tool Widgets
+       ========================================================================== */
+    .focus-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .focus-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .focus-today-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--m-sage-bg);
+      color: var(--m-sage-ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .focus-dial-wrap {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 4px 0 14px;
+    }
+
+    .ring-box {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ring-svg {
+      width: 112px;
+      height: 112px;
+      transform: rotate(-90deg);
+    }
+
+    .ring-track {
+      fill: none;
+      stroke: var(--bg-subtle);
+      stroke-width: 8;
+    }
+
+    .ring-progress {
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 8;
+      stroke-linecap: round;
+      stroke-dasharray: 289.03;
+      stroke-dashoffset: 0;
+      transition: stroke-dashoffset 280ms linear, stroke var(--dur-med);
+    }
+
+    .ring-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .timer-digits {
+      font-family: var(--font-mono);
+      font-size: 1.48rem;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .timer-mode-label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .focus-controls {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .focus-btn-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .focus-btn-row .btn-primary {
+      flex: 1;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .preset-chip {
+      min-height: 44px;
+      padding: 6px 6px;
+      border-radius: 12px;
+      background: var(--bg-subtle);
+      border: 1.5px solid transparent;
+      color: var(--text-primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.2;
+      transition: background-color var(--dur-fast), border-color var(--dur-fast), transform var(--dur-fast);
+    }
+
+    .preset-chip:active {
+      transform: scale(0.96);
+    }
+
+    .preset-chip strong {
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .preset-chip span {
+      font-size: 0.7rem;
+      color: var(--text-secondary);
+      margin-top: 1px;
+    }
+
+    .preset-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .preset-chip.active span {
+      color: var(--accent-ink);
+    }
+
+    .custom-min-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .custom-min-input {
+      width: 84px;
+      min-height: 44px;
+      padding: 6px 10px;
+      text-align: center;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      font-weight: 700;
+      font-size: 0.96rem;
+      -moz-appearance: textfield;
+      appearance: textfield;
+    }
+
+    .custom-min-input::-webkit-outer-spin-button,
+    .custom-min-input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    /* Home Tool Widget Grid (Mobile Desktop Widgets) */
+    .widgets-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 2px;
+    }
+
+    .widgets-title {
+      margin: 0;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .widget-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .widget-card {
+      text-align: left;
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 128px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--dur-fast), box-shadow var(--dur-fast);
+    }
+
+    .widget-card:active {
+      transform: scale(0.97);
+    }
+
+    .widget-card.span-2 {
+      grid-column: span 2;
+      min-height: 88px;
+      flex-direction: row;
+      align-items: center;
+    }
+
+    .w-terra { background: var(--m-terra-bg); color: var(--m-terra-ink); }
+    .w-blue  { background: var(--m-blue-bg);  color: var(--m-blue-ink); }
+    .w-ochre { background: var(--m-ochre-bg); color: var(--m-ochre-ink); }
+    .w-rose  { background: var(--m-rose-bg);  color: var(--m-rose-ink); }
+    .w-slate { background: var(--m-slate-bg); color: var(--m-slate-ink); }
+    .w-sage  { background: var(--m-sage-bg);  color: var(--m-sage-ink); }
+
+    .widget-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .widget-icon-wrap {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    [data-theme="dark"] .widget-icon-wrap {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .widget-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.58);
+    }
+
+    [data-theme="dark"] .widget-pill {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .widget-name {
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0;
+    }
+
+    .widget-meta {
+      font-size: 0.78rem;
+      opacity: 0.88;
+      margin-top: 3px;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .report-banner {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .report-banner-text {
+      min-width: 0;
+    }
+
+    .report-banner-text strong {
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    .report-banner-text span {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       6. MODULE 2: Homework To-Do
+       ========================================================================== */
+    .subject-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .subject-chip {
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      transition: transform var(--dur-fast), border-color var(--dur-fast), background-color var(--dur-fast);
+    }
+
+    .subject-chip:active {
+      transform: scale(0.95);
+    }
+
+    .subject-chip.active {
+      border-color: currentColor;
+    }
+
+    .subj-bc { background: var(--m-rose-bg); color: var(--m-rose-ink); }
+    .subj-bm { background: var(--m-terra-bg); color: var(--m-terra-ink); }
+    .subj-bi { background: var(--m-blue-bg); color: var(--m-blue-ink); }
+    .subj-math { background: var(--m-sage-bg); color: var(--m-sage-ink); }
+    .subj-sci { background: var(--m-ochre-bg); color: var(--m-ochre-ink); }
+    .subj-other { background: var(--m-slate-bg); color: var(--m-slate-ink); }
+
+    .hw-input-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .hw-progress-bar {
+      height: 8px;
+      background: var(--bg-subtle);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      margin: 10px 0 4px;
+    }
+
+    .hw-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      border-radius: var(--radius-pill);
+      transition: width 280ms var(--ease-out);
+    }
+
+    .hw-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hw-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .hw-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 10px 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      transition: opacity var(--dur-med), transform var(--dur-med), background-color var(--dur-med);
+    }
+
+    .hw-item.done {
+      background: var(--bg-subtle);
+      opacity: 0.78;
+    }
+
+    .hw-item.pop-anim {
+      animation: taskPop 260ms var(--ease-out);
+    }
+
+    @keyframes taskPop {
+      0% { transform: scale(1); }
+      45% { transform: scale(0.975); }
+      100% { transform: scale(1); }
+    }
+
+    .hw-check-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin: -4px 0 -4px -4px;
+    }
+
+    .hw-check-box {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      border: 2px solid var(--border-strong);
+      background: var(--bg-surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-inverse);
+      transition: background-color var(--dur-fast), border-color var(--dur-fast), transform var(--dur-fast);
+    }
+
+    .hw-item.done .hw-check-box {
+      background: var(--success);
+      border-color: var(--success);
+      transform: scale(1.06);
+    }
+
+    .hw-body {
+      flex: 1;
+      min-width: 0;
+      cursor: pointer;
+    }
+
+    .hw-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 3px;
+    }
+
+    .hw-text {
+      display: block;
+      font-size: 0.94rem;
+      line-height: 1.4;
+      word-break: break-word;
+      position: relative;
+      transition: color var(--dur-med);
+    }
+
+    .hw-item.done .hw-text {
+      color: var(--text-muted);
+      text-decoration: line-through;
+      text-decoration-thickness: 2px;
+    }
+
+    .hw-del-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hw-del-btn:hover {
+      color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border-radius: var(--radius-md);
+      border: 1px dashed var(--border-strong);
+    }
+
+    .empty-state p {
+      margin: 8px 0 0;
+      font-size: 0.88rem;
+    }
+
+    /* ==========================================================================
+       7. MODULE 3: Trilingual Word & TTS Helper
+       ========================================================================== */
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .lang-btn {
+      min-height: 44px;
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast);
+    }
+
+    .lang-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .tts-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .speaking-pulse {
+      animation: speakPulse 900ms ease-in-out infinite;
+    }
+
+    @keyframes speakPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+
+    .dictation-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--m-blue-bg);
+      color: var(--m-blue-ink);
+      margin-bottom: 12px;
+    }
+
+    .switch-btn {
+      min-width: 54px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .switch-track {
+      width: 50px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      transition: background-color var(--dur-fast);
+    }
+
+    .switch-btn[aria-checked="true"] .switch-track {
+      background: var(--accent);
+    }
+
+    .switch-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+      transform: translateX(0);
+      transition: transform var(--dur-fast) var(--ease-out);
+    }
+
+    .switch-btn[aria-checked="true"] .switch-thumb {
+      transform: translateX(22px);
+    }
+
+    .quiz-box {
+      display: none;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quiz-box.active {
+      display: flex;
+    }
+
+    .word-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .word-card {
+      padding: 12px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .word-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .word-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .word-text {
+      font-size: 1.06rem;
+      font-weight: 700;
+      word-break: break-word;
+      line-height: 1.35;
+    }
+
+    .word-masked {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+    }
+
+    .word-note {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .word-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .word-act-btn {
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .word-act-btn.speak-btn {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+
+    /* ==========================================================================
+       8. MODULE 4: Step-by-Step Calculator
+       ========================================================================== */
+    .calc-screen {
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .calc-history {
+      max-height: 152px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .calc-history:empty::before {
+      content: "计算历史将显示在这里，点击结果可继续算或复制";
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 12px 4px;
+      display: block;
+    }
+
+    .calc-hist-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+    }
+
+    .calc-hist-expr {
+      flex: 1;
+      min-width: 0;
+      overflow-x: auto;
+      white-space: nowrap;
+      color: var(--text-secondary);
+      text-align: left;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    .calc-hist-expr strong {
+      color: var(--text-primary);
+      margin-left: 4px;
+    }
+
+    .calc-hist-actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .calc-mini-btn {
+      min-width: 46px;
+      min-height: 44px;
+      padding: 0 10px;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--accent-ink);
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .calc-current {
+      text-align: right;
+      min-height: 74px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .calc-expr-line {
+      font-family: var(--font-mono);
+      font-size: 1.48rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      overflow-x: auto;
+      white-space: nowrap;
+      line-height: 1.3;
+    }
+
+    .calc-preview-line {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent-ink);
+      min-height: 24px;
+      margin-top: 2px;
+    }
+
+    .calc-preview-line.err {
+      color: var(--danger);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+    }
+
+    .calc-util-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .calc-util-btn {
+      min-height: 44px;
+      border-radius: 12px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .calc-keypad {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .calc-key {
+      min-height: 54px;
+      border-radius: 14px;
+      font-size: 1.24rem;
+      font-weight: 700;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+      transition: transform 80ms, background-color 120ms;
+    }
+
+    .calc-key:active {
+      transform: scale(0.95);
+    }
+
+    .calc-key.op {
+      background: var(--m-ochre-bg);
+      color: var(--m-ochre-ink);
+      border-color: transparent;
+      font-size: 1.35rem;
+    }
+
+    .calc-key.fn {
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .calc-key.eq {
+      background: var(--accent);
+      color: var(--text-inverse);
+      border-color: var(--accent);
+      font-size: 1.4rem;
+    }
+
+    /* ==========================================================================
+       9. MODULE 5: Unit Converter
+       ========================================================================== */
+    .unit-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .unit-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 8px 12px;
+      transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
+    }
+
+    .unit-row:focus-within {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .unit-meta {
+      width: 96px;
+      flex-shrink: 0;
+    }
+
+    .unit-symbol {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent-ink);
+      line-height: 1.2;
+    }
+
+    .unit-name {
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+    }
+
+    .unit-input {
+      flex: 1;
+      min-width: 0;
+      min-height: 44px;
+      border: none;
+      background: transparent;
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      outline: none;
+    }
+
+    .unit-input:focus-visible {
+      outline: none;
+    }
+
+    .compound-card {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--m-sage-bg);
+      color: var(--m-sage-ink);
+      font-size: 0.9rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .formula-card {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .formula-card strong {
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* ==========================================================================
+       10. MODULE 6: Scratchpad & 2-Min Quick Math
+       ========================================================================== */
+    .sub-panel {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sub-panel.active {
+      display: flex;
+    }
+
+    .canvas-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .tool-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .color-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .color-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .color-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+    }
+
+    .canvas-stage {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid var(--border-strong);
+      background-color: var(--canvas-bg);
+      overflow: hidden;
+      box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.04);
+      touch-action: none;
+    }
+
+    /* Background Grid Patterns (Underneath Transparent Canvas) */
+    .canvas-stage.bg-grid {
+      background-image:
+        linear-gradient(to right, var(--canvas-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--canvas-grid) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .canvas-stage.bg-tianzi {
+      background-image:
+        linear-gradient(to right, var(--canvas-tianzi-outer) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, var(--canvas-tianzi-outer) 1.5px, transparent 1.5px),
+        linear-gradient(to right, transparent 27px, var(--canvas-tianzi-inner) 27px, var(--canvas-tianzi-inner) 28px, transparent 28px),
+        linear-gradient(to bottom, transparent 27px, var(--canvas-tianzi-inner) 27px, var(--canvas-tianzi-inner) 28px, transparent 28px);
+      background-size: 56px 56px;
+    }
+
+    .canvas-stage canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: crosshair;
+      display: block;
+    }
+
+    /* Quick Math Arena */
+    .math-hud {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .hud-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    .hud-label {
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .hud-val {
+      font-family: var(--font-mono);
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .math-timer-bar {
+      height: 6px;
+      background: var(--bg-subtle);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+    }
+
+    .math-timer-fill {
+      height: 100%;
+      width: 100%;
+      background: var(--accent);
+      transition: width 250ms linear;
+    }
+
+    .math-stage {
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 14px;
+      text-align: center;
+      min-height: 146px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: border-color var(--dur-fast), background-color var(--dur-fast);
+    }
+
+    .math-stage.flash-ok {
+      border-color: var(--success);
+      background: var(--success-soft);
+    }
+
+    .math-stage.flash-err {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .math-question {
+      font-family: var(--font-mono);
+      font-size: 1.85rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .math-answer-slot {
+      min-width: 124px;
+      min-height: 46px;
+      padding: 4px 16px;
+      border-radius: 12px;
+      border: 2px solid var(--accent);
+      background: var(--bg-surface);
+      font-family: var(--font-mono);
+      font-size: 1.5rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-ink);
+    }
+
+    .math-feedback {
+      min-height: 22px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .math-feedback.ok { color: var(--success); }
+    .math-feedback.err { color: var(--danger); }
+
+    .math-numpad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .math-key {
+      min-height: 50px;
+      border-radius: 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      font-size: 1.24rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .math-key:active {
+      transform: scale(0.95);
+    }
+
+    .math-key.submit {
+      background: var(--accent);
+      color: var(--text-inverse);
+      border-color: var(--accent);
+      font-size: 1rem;
+    }
+
+    .mistake-list {
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: left;
+    }
+
+    .mistake-item {
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--danger-soft);
+      color: var(--danger);
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       11. Bottom Quick Navigation Bar
+       ========================================================================== */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      z-index: 50;
+      background: var(--bg-nav);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding: 6px 6px calc(6px + var(--safe-bottom));
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 2px;
+    }
+
+    @media (min-width: 520px) {
+      .bottom-nav {
+        position: sticky;
+        left: auto;
+        transform: none;
+      }
+    }
+
+    .nav-item {
+      min-height: 52px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      color: var(--text-muted);
+      font-size: 0.7rem;
+      font-weight: 600;
+      transition: background-color var(--dur-fast), color var(--dur-fast), transform var(--dur-fast);
+    }
+
+    .nav-item:active {
+      transform: scale(0.94);
+    }
+
+    .nav-item.active {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+
+    /* ==========================================================================
+       12. Modal Sheet & Floating Toast
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(20, 24, 22, 0.52);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 456px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 82dvh;
+      overflow-y: auto;
+    }
+
+    .report-preview {
+      width: 100%;
+      min-height: 190px;
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      line-height: 1.55;
+      resize: none;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(var(--nav-height) + var(--safe-bottom) + 16px);
+      transform: translate(-50%, 16px);
+      z-index: 90;
+      background: var(--text-primary);
+      color: var(--text-inverse);
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ======================================================================
+         TOP HEADER & PERSISTENT FOCUS STATUS BAR
+         ====================================================================== -->
+    <header class="app-header">
+      <div class="header-row">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+              <path d="M8 7h8"/>
+              <path d="M8 11h5"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1 class="brand-title">智能学习功课桌</h1>
+            <div class="brand-sub">
+              <span id="header-date">准备中…</span>
+              <span>·</span>
+              <span>SJKC UASA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="btn-sound-toggle" aria-label="切换提示音开关" aria-pressed="true" title="提示音开关">
+            <svg id="icon-sound-on" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+            </svg>
+            <svg id="icon-sound-off" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <line x1="23" y1="9" x2="17" y2="15"/>
+              <line x1="17" y1="9" x2="23" y2="15"/>
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn theme-btn" id="btn-theme-toggle" aria-label="切换护眼主题">
+            <svg id="icon-theme" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2"/><path d="M12 20v2"/>
+              <path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/>
+              <path d="M2 12h2"/><path d="M20 12h2"/>
+              <path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <span id="label-theme">护眼纸张</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Persistent Compact Focus Bar (shown across all tool views) -->
+      <div class="mini-focus-bar" id="mini-focus-bar" role="region" aria-label="专注倒计时状态栏">
+        <button type="button" class="mini-focus-left" id="btn-mini-open-home" aria-label="回到主页展开番茄专注钟">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="13" r="8"/>
+            <path d="M12 9v4l2 2"/>
+            <path d="M5 3 2 6"/><path d="m22 6-3-3"/>
+          </svg>
+          <span class="mini-focus-time tabular" id="mini-timer-display">25:00</span>
+          <span class="mini-focus-meta" id="mini-timer-meta">专注 · 今日 0 分钟</span>
+        </button>
+        <button type="button" class="mini-focus-btn" id="btn-mini-toggle">开始</button>
+        <div class="mini-focus-progress" id="mini-focus-progress"></div>
+      </div>
+    </header>
+
+    <!-- ======================================================================
+         MAIN VIEWS
+         ====================================================================== -->
+    <main class="app-main">
+
+      <!-- ====================================================================
+           VIEW 1: HOME (Hero Focus Timer + Mobile Desktop Widgets)
+           ==================================================================== -->
+      <section class="view active" id="view-home" aria-label="学习主页与番茄专注钟">
+        <!-- Module 1: Focus Timer & UASA Exam Countdown -->
+        <div class="focus-card">
+          <div class="focus-top">
+            <h2 class="section-title">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="13" r="8"/>
+                <path d="M12 9v4l2.5 1.5"/>
+                <path d="M9 2h6"/>
+              </svg>
+              番茄专注钟 · 考试倒计时
+            </h2>
+            <span class="focus-today-chip tabular" id="today-focus-badge">今日 0 分钟</span>
+          </div>
+
+          <div class="focus-dial-wrap">
+            <div class="ring-box" aria-live="off">
+              <svg class="ring-svg" viewBox="0 0 100 100" aria-hidden="true">
+                <circle class="ring-track" cx="50" cy="50" r="46"></circle>
+                <circle class="ring-progress" id="timer-ring" cx="50" cy="50" r="46"></circle>
+              </svg>
+              <div class="ring-center">
+                <div class="timer-digits tabular" id="timer-display">25:00</div>
+                <div class="timer-mode-label" id="timer-status-text">准备专注</div>
+              </div>
+            </div>
+
+            <div class="focus-controls">
+              <div class="focus-btn-row">
+                <button type="button" class="btn btn-primary" id="btn-timer-start">
+                  <svg id="icon-timer-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon points="6 4 20 12 6 20 6 4"/>
+                  </svg>
+                  <svg id="icon-timer-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none">
+                    <rect x="6" y="4" width="4" height="16" rx="1"/>
+                    <rect x="14" y="4" width="4" height="16" rx="1"/>
+                  </svg>
+                  <span id="label-timer-start">开始专注</span>
+                </button>
+                <button type="button" class="btn btn-secondary" id="btn-timer-reset" aria-label="重置计时器" title="重置">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                    <path d="M3 3v5h5"/>
+                  </svg>
+                </button>
+              </div>
+              <button type="button" class="btn btn-outline" id="btn-timer-log-early" style="display:none; font-size:0.82rem;">
+                提前结算已专注时长
+              </button>
+              <div class="custom-min-row">
+                <label class="sr-only" for="input-custom-min">自定义分钟数</label>
+                <input type="number" id="input-custom-min" class="custom-min-input tabular" min="1" max="180" value="25" inputmode="numeric" placeholder="分钟">
+                <button type="button" class="btn btn-secondary" id="btn-set-custom-min" style="flex:1; font-size:0.84rem;">设定分钟</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preset-grid" role="group" aria-label="快捷时长预设">
+            <button type="button" class="preset-chip active" data-preset-min="25" data-preset-mode="focus">
+              <strong>25 分钟</strong>
+              <span>番茄专注</span>
+            </button>
+            <button type="button" class="preset-chip" data-preset-min="5" data-preset-mode="break">
+              <strong>5 分钟</strong>
+              <span>护眼休息</span>
+            </button>
+            <button type="button" class="preset-chip" data-preset-min="75" data-preset-mode="exam">
+              <strong>75 分钟</strong>
+              <span>UASA 模拟考</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Desktop Widgets Grid -->
+        <div class="widgets-header">
+          <h2 class="widgets-title">学习工作台 · 轻点即用</h2>
+          <span class="badge tabular" id="home-summary-badge">功课 0/0</span>
+        </div>
+
+        <div class="widget-grid">
+          <!-- Widget: Homework -->
+          <button type="button" class="widget-card w-terra" data-nav-target="homework">
+            <div class="widget-top">
+              <div class="widget-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4"/>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                </svg>
+              </div>
+              <span class="widget-pill tabular" id="w-hw-badge">待做 0</span>
+            </div>
+            <div>
+              <h3 class="widget-name">功课打卡清单</h3>
+              <p class="widget-meta" id="w-hw-preview">记录今日各科作业</p>
+            </div>
+          </button>
+
+          <!-- Widget: Trilingual Dictation -->
+          <button type="button" class="widget-card w-blue" data-nav-target="dictation">
+            <div class="widget-top">
+              <div class="widget-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="22"/>
+                </svg>
+              </div>
+              <span class="widget-pill tabular" id="w-word-badge">0 词</span>
+            </div>
+            <div>
+              <h3 class="widget-name">三语听写本</h3>
+              <p class="widget-meta">华文 · BM · EN 朗读与自测</p>
+            </div>
+          </button>
+
+          <!-- Widget: Step-by-Step Calculator -->
+          <button type="button" class="widget-card w-ochre" data-nav-target="calc">
+            <div class="widget-top">
+              <div class="widget-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2"/>
+                  <line x1="8" y1="6" x2="16" y2="6"/>
+                  <line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/>
+                  <line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/>
+                </svg>
+              </div>
+              <span class="widget-pill">算式核对</span>
+            </div>
+            <div>
+              <h3 class="widget-name">历史计算器</h3>
+              <p class="widget-meta tabular" id="w-calc-preview">保留完整多步算式</p>
+            </div>
+          </button>
+
+          <!-- Widget: Unit Converter -->
+          <button type="button" class="widget-card w-rose" data-nav-target="convert">
+            <div class="widget-top">
+              <div class="widget-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/>
+                  <path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/>
+                </svg>
+              </div>
+              <span class="widget-pill">4 大换算</span>
+            </div>
+            <div>
+              <h3 class="widget-name">单位换算器</h3>
+              <p class="widget-meta">长度 · 质量 · 体积 · 时间</p>
+            </div>
+          </button>
+
+          <!-- Widget: Scratchpad & Quick Math (Span 2) -->
+          <button type="button" class="widget-card w-slate span-2" data-nav-target="scratch">
+            <div style="display:flex; align-items:center; gap:12px; min-width:0;">
+              <div class="widget-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"/>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+              </div>
+              <div style="min-width:0;">
+                <h3 class="widget-name">随手草稿纸 & 2分钟速算热身</h3>
+                <p class="widget-meta" id="w-math-preview">方格/田字格手写演算 · 速算最高分 0</p>
+              </div>
+            </div>
+            <span class="widget-pill" style="flex-shrink:0;">打开</span>
+          </button>
+        </div>
+
+        <!-- Quick WhatsApp Report Shortcut -->
+        <div class="report-banner">
+          <div class="report-banner-text">
+            <strong>今日学习打卡报告</strong>
+            <span>生成整齐格式，直接粘贴发到 WhatsApp</span>
+          </div>
+          <button type="button" class="btn btn-primary" id="btn-home-copy-report" style="font-size:0.84rem; padding:0 14px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            一键复制
+          </button>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           VIEW 2: HOMEWORK TO-DO
+           ==================================================================== -->
+      <section class="view" id="view-homework" aria-label="功课打卡清单">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="section-title">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 11l3 3L22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+              添加今日功课
+            </h2>
+            <span class="badge badge-accent tabular" id="hw-progress-label">0 / 0 完成</span>
+          </div>
+
+          <div class="subject-chips" id="subject-selector" role="radiogroup" aria-label="选择科目">
+            <button type="button" class="subject-chip subj-bc active" data-subject="bc" aria-checked="true" role="radio">华文</button>
+            <button type="button" class="subject-chip subj-bm" data-subject="bm" aria-checked="false" role="radio">国语 BM</button>
+            <button type="button" class="subject-chip subj-bi" data-subject="bi" aria-checked="false" role="radio">英文</button>
+            <button type="button" class="subject-chip subj-math" data-subject="math" aria-checked="false" role="radio">数学</button>
+            <button type="button" class="subject-chip subj-sci" data-subject="sci" aria-checked="false" role="radio">科学</button>
+            <button type="button" class="subject-chip subj-other" data-subject="other" aria-checked="false" role="radio">其他</button>
+          </div>
+
+          <form id="hw-form" class="hw-input-row" autocomplete="off">
+            <label class="sr-only" for="input-hw-text">功课内容</label>
+            <input type="text" id="input-hw-text" class="input-field" placeholder="例如：数学课本第48页 练习2…" maxlength="120">
+            <button type="submit" class="btn btn-primary" id="btn-hw-add">添加</button>
+          </form>
+
+          <div class="hw-progress-bar" aria-hidden="true">
+            <div class="hw-progress-fill" id="hw-progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="hw-toolbar" style="margin-bottom:12px;">
+            <div class="pill-row" id="hw-filter-row" role="tablist" aria-label="筛选功课状态">
+              <button type="button" class="pill-btn active" data-hw-filter="all" style="min-height:44px;">全部</button>
+              <button type="button" class="pill-btn" data-hw-filter="pending" style="min-height:44px;">待完成</button>
+              <button type="button" class="pill-btn" data-hw-filter="done" style="min-height:44px;">已完成</button>
+            </div>
+            <button type="button" class="btn btn-danger-soft" id="btn-hw-clear-done" style="font-size:0.82rem; padding:0 12px;">
+              清除已完成
+            </button>
+          </div>
+
+          <ul class="hw-list" id="hw-list" aria-live="polite"></ul>
+
+          <div style="margin-top:14px; display:flex; gap:8px;">
+            <button type="button" class="btn btn-primary btn-full" id="btn-hw-copy-report">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              一键复制今日学习打卡报告
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-hw-preview-report" aria-label="预览打卡报告">预览</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           VIEW 3: TRILINGUAL WORD & TTS HELPER
+           ==================================================================== -->
+      <section class="view" id="view-dictation" aria-label="三语生词朗读与听写本">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="section-title">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+              </svg>
+              三语朗读与生词录入
+            </h2>
+            <span class="badge" id="tts-status-badge">语音就绪</span>
+          </div>
+
+          <div class="lang-grid" id="tts-lang-selector" role="radiogroup" aria-label="选择朗读语言">
+            <button type="button" class="lang-btn active" data-lang="zh-CN" role="radio" aria-checked="true">华文 (zh-CN)</button>
+            <button type="button" class="lang-btn" data-lang="ms-MY" role="radio" aria-checked="false">国语 BM (ms-MY)</button>
+            <button type="button" class="lang-btn" data-lang="en-GB" role="radio" aria-checked="false">英文 UK (en-GB)</button>
+            <button type="button" class="lang-btn" data-lang="en-US" role="radio" aria-checked="false">英文 US (en-US)</button>
+          </div>
+
+          <div class="segmented" id="tts-speed-selector" role="group" aria-label="语速切换" style="margin-bottom:12px;">
+            <button type="button" class="segmented-btn active" data-rate="1.0">正常语速 (1.0x)</button>
+            <button type="button" class="segmented-btn" data-rate="0.7">慢速听写 (0.7x)</button>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            <div>
+              <label class="field-label" for="input-tts-word">输入单词 / 成语 / 短句</label>
+              <input type="text" id="input-tts-word" class="input-field" placeholder="例如：bertanggungjawab / environment / 一丝不苟" maxlength="160">
+            </div>
+            <div>
+              <label class="field-label" for="input-tts-note">意思或拼音备注（选填，听写自测时可作提示）</label>
+              <input type="text" id="input-tts-note" class="input-field" placeholder="例如：负责任的 / 环境" maxlength="100">
+            </div>
+          </div>
+
+          <div class="tts-actions">
+            <button type="button" class="btn btn-primary" id="btn-tts-speak">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              </svg>
+              朗读发音
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-tts-save">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/>
+                <polyline points="17 21 17 13 7 13 7 21"/>
+                <polyline points="7 3 7 8 15 8"/>
+              </svg>
+              存入听写词库
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="section-title">我的听写词库</h2>
+            <span class="badge badge-accent tabular" id="wordbank-count">0 词</span>
+          </div>
+
+          <div class="dictation-bar">
+            <div>
+              <strong style="font-size:0.9rem; display:block;">听写自测模式（隐藏拼写）</strong>
+              <span style="font-size:0.78rem; opacity:0.88;">仅听发音默写，写完点击核对</span>
+            </div>
+            <button type="button" class="switch-btn" id="btn-dictation-mode" role="switch" aria-checked="false" aria-label="开启或关闭听写自测隐藏拼写模式">
+              <span class="switch-track"><span class="switch-thumb"></span></span>
+            </button>
+          </div>
+
+          <!-- Active Self-Test Quick Bar -->
+          <div class="quiz-box" id="dictation-quiz-box">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <strong style="font-size:0.88rem;" id="quiz-progress-text">听写自测：第 1 / 1 词</strong>
+              <button type="button" class="btn btn-outline" id="btn-quiz-shuffle" style="min-height:44px; padding:0 12px; font-size:0.8rem;">随机打乱</button>
+            </div>
+            <div style="display:flex; gap:8px;">
+              <button type="button" class="btn btn-primary" id="btn-quiz-play" style="flex:1; font-size:0.86rem;">
+                播报本题发音
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-quiz-slow" style="font-size:0.86rem;">
+                0.7x 慢读
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-quiz-next" style="font-size:0.86rem;">
+                下一词
+              </button>
+            </div>
+            <div style="display:flex; gap:8px;">
+              <label class="sr-only" for="input-quiz-check">输入听写答案核对</label>
+              <input type="text" id="input-quiz-check" class="input-field" placeholder="可在此打字检验拼写（或在纸上写）…" autocomplete="off" spellcheck="false">
+              <button type="button" class="btn btn-primary" id="btn-quiz-verify" style="font-size:0.86rem;">核对</button>
+            </div>
+            <div id="quiz-feedback" style="font-size:0.84rem; font-weight:700; min-height:20px;"></div>
+          </div>
+
+          <div class="pill-row" id="word-filter-row" style="margin-bottom:12px;">
+            <button type="button" class="pill-btn active" data-word-filter="all">全部</button>
+            <button type="button" class="pill-btn" data-word-filter="zh-CN">华文</button>
+            <button type="button" class="pill-btn" data-word-filter="ms-MY">国语 BM</button>
+            <button type="button" class="pill-btn" data-word-filter="en">英文</button>
+          </div>
+
+          <div class="word-list" id="word-list"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           VIEW 4: STEP-BY-STEP CALCULATOR
+           ==================================================================== -->
+      <section class="view" id="view-calc" aria-label="带算式历史的大屏计算器">
+        <div class="calc-screen">
+          <div class="calc-history" id="calc-history" aria-label="计算历史记录"></div>
+          <div class="calc-current">
+            <div class="calc-expr-line tabular" id="calc-expr" aria-live="polite">0</div>
+            <div class="calc-preview-line tabular" id="calc-preview"></div>
+          </div>
+        </div>
+
+        <div class="calc-util-row">
+          <button type="button" class="calc-util-btn" data-calc-val="(">(</button>
+          <button type="button" class="calc-util-btn" data-calc-val=")">)</button>
+          <button type="button" class="calc-util-btn" id="btn-calc-copy">复制结果</button>
+          <button type="button" class="calc-util-btn" id="btn-calc-clear-hist">清空历史</button>
+        </div>
+
+        <div class="calc-keypad" id="calc-keypad" role="group" aria-label="计算器按键">
+          <button type="button" class="calc-key fn" data-calc-act="ac">AC</button>
+          <button type="button" class="calc-key fn" data-calc-act="del" aria-label="退格"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg></button>
+          <button type="button" class="calc-key fn" data-calc-val="%">%</button>
+          <button type="button" class="calc-key op" data-calc-val="÷" aria-label="除">÷</button>
+
+          <button type="button" class="calc-key" data-calc-val="7">7</button>
+          <button type="button" class="calc-key" data-calc-val="8">8</button>
+          <button type="button" class="calc-key" data-calc-val="9">9</button>
+          <button type="button" class="calc-key op" data-calc-val="×" aria-label="乘">×</button>
+
+          <button type="button" class="calc-key" data-calc-val="4">4</button>
+          <button type="button" class="calc-key" data-calc-val="5">5</button>
+          <button type="button" class="calc-key" data-calc-val="6">6</button>
+          <button type="button" class="calc-key op" data-calc-val="-" aria-label="减">−</button>
+
+          <button type="button" class="calc-key" data-calc-val="1">1</button>
+          <button type="button" class="calc-key" data-calc-val="2">2</button>
+          <button type="button" class="calc-key" data-calc-val="3">3</button>
+          <button type="button" class="calc-key op" data-calc-val="+" aria-label="加">+</button>
+
+          <button type="button" class="calc-key" data-calc-val="00">00</button>
+          <button type="button" class="calc-key" data-calc-val="0">0</button>
+          <button type="button" class="calc-key" data-calc-val=".">.</button>
+          <button type="button" class="calc-key eq" data-calc-act="eq" aria-label="等于">=</button>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           VIEW 5: UNIT CONVERTER
+           ==================================================================== -->
+      <section class="view" id="view-convert" aria-label="小学数学与科学单位换算器">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="section-title">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/>
+                <path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/>
+              </svg>
+              小学必考单位换算
+            </h2>
+            <button type="button" class="btn btn-secondary" id="btn-unit-clear" style="min-height:44px; padding:0 12px; font-size:0.82rem;">清空</button>
+          </div>
+
+          <div class="segmented" id="unit-cat-tabs" role="tablist" aria-label="换算类别" style="margin-bottom:14px;">
+            <button type="button" class="segmented-btn active" data-unit-cat="length" role="tab" aria-selected="true">长度</button>
+            <button type="button" class="segmented-btn" data-unit-cat="mass" role="tab" aria-selected="false">质量</button>
+            <button type="button" class="segmented-btn" data-unit-cat="volume" role="tab" aria-selected="false">体积</button>
+            <button type="button" class="segmented-btn" data-unit-cat="time" role="tab" aria-selected="false">时间</button>
+          </div>
+
+          <div class="unit-list" id="unit-inputs-container"></div>
+
+          <div class="compound-card" id="unit-compound-box" style="margin-top:12px; display:none;">
+            <span>复名数参考</span>
+            <span class="tabular" id="unit-compound-text"></span>
+          </div>
+
+          <div class="pill-row" id="unit-presets" style="margin-top:12px;">
+            <button type="button" class="pill-btn" data-quick-num="0.25">0.25</button>
+            <button type="button" class="pill-btn" data-quick-num="0.5">0.5</button>
+            <button type="button" class="pill-btn" data-quick-num="0.75">0.75</button>
+            <button type="button" class="pill-btn" data-quick-num="1">1</button>
+            <button type="button" class="pill-btn" data-quick-num="1.5">1.5</button>
+            <button type="button" class="pill-btn" data-quick-num="100">100</button>
+          </div>
+
+          <div class="formula-card" id="unit-formula-box" style="margin-top:12px;"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           VIEW 6: SCRATCHPAD & 2-MIN QUICK MATH
+           ==================================================================== -->
+      <section class="view" id="view-scratch" aria-label="随手草稿纸与速算热身">
+        <div class="segmented" id="scratch-sub-tabs" role="tablist" aria-label="草稿纸或速算闯关">
+          <button type="button" class="segmented-btn active" data-sub="pad" role="tab" aria-selected="true">随手草稿纸</button>
+          <button type="button" class="segmented-btn" data-sub="math" role="tab" aria-selected="false">2分钟速算闯关</button>
+        </div>
+
+        <!-- 6A: Touch Scratchpad -->
+        <div class="sub-panel active" id="panel-pad">
+          <div class="card" style="padding:12px;">
+            <div class="canvas-toolbar" style="margin-bottom:10px;">
+              <div class="tool-group" role="group" aria-label="画笔颜色与橡皮擦">
+                <button type="button" class="color-btn active" data-pen-tool="ink" aria-label="黑笔" title="黑笔">
+                  <span class="color-dot" id="dot-ink" style="background:#232826;"></span>
+                </button>
+                <button type="button" class="color-btn" data-pen-tool="red" aria-label="红笔" title="红笔">
+                  <span class="color-dot" style="background:#C93B3B;"></span>
+                </button>
+                <button type="button" class="color-btn" data-pen-tool="blue" aria-label="蓝笔" title="蓝笔">
+                  <span class="color-dot" style="background:#2663B8;"></span>
+                </button>
+                <button type="button" class="color-btn" data-pen-tool="eraser" aria-label="橡皮擦" title="橡皮擦">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/>
+                    <path d="M22 21H7"/>
+                    <path d="m5 11 9 9"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="tool-group">
+                <button type="button" class="icon-btn" id="btn-pad-undo" aria-label="撤销上一笔" title="撤销">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 14 4 9l5-5"/>
+                    <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/>
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-danger-soft" id="btn-pad-clear" style="min-height:44px; padding:0 12px; font-size:0.82rem;">清空</button>
+              </div>
+            </div>
+
+            <div class="canvas-stage bg-grid" id="canvas-stage">
+              <canvas id="scratch-canvas" aria-label="手指触屏草稿画板"></canvas>
+            </div>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:10px; flex-wrap:wrap;">
+              <div class="pill-row" id="pad-bg-selector" role="group" aria-label="底纹切换">
+                <button type="button" class="pill-btn active" data-pad-bg="grid" style="min-height:44px;">方格纸</button>
+                <button type="button" class="pill-btn" data-pad-bg="tianzi" style="min-height:44px;">田字格</button>
+                <button type="button" class="pill-btn" data-pad-bg="blank" style="min-height:44px;">空白纸</button>
+              </div>
+              <button type="button" class="pill-btn" id="btn-pad-width" style="min-height:44px;">笔粗：中</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6B: 2-Minute Quick Math Challenge -->
+        <div class="sub-panel" id="panel-math">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="section-title">2分钟速算热身</h2>
+              <span class="badge badge-accent tabular" id="math-best-badge">最高 0 分</span>
+            </div>
+
+            <div class="pill-row" id="math-mode-selector" style="margin-bottom:12px;">
+              <button type="button" class="pill-btn active" data-math-mode="mixed">四则综合</button>
+              <button type="button" class="pill-btn" data-math-mode="times">九九乘法</button>
+              <button type="button" class="pill-btn" data-math-mode="challenge">高年级挑战</button>
+            </div>
+
+            <div class="math-hud" style="margin-bottom:10px;">
+              <div class="hud-box">
+                <div class="hud-label">剩余时间</div>
+                <div class="hud-val tabular" id="math-time-val">02:00</div>
+              </div>
+              <div class="hud-box">
+                <div class="hud-label">当前得分</div>
+                <div class="hud-val tabular" id="math-score-val">0</div>
+              </div>
+              <div class="hud-box">
+                <div class="hud-label">连击 Combo</div>
+                <div class="hud-val tabular" id="math-combo-val">0</div>
+              </div>
+            </div>
+
+            <div class="math-timer-bar" style="margin-bottom:12px;">
+              <div class="math-timer-fill" id="math-timer-fill"></div>
+            </div>
+
+            <!-- Idle / Intro or Active Question Stage -->
+            <div class="math-stage" id="math-stage">
+              <div id="math-idle-view" style="width:100%;">
+                <p style="margin:0 0 12px; font-size:0.92rem; color:var(--text-secondary);">
+                  做功课前热身大脑！2分钟内答对越多、连击越高分。
+                </p>
+                <button type="button" class="btn btn-primary btn-full" id="btn-math-start">开始 2 分钟速算闯关</button>
+              </div>
+
+              <div id="math-active-view" style="display:none; width:100%;">
+                <div class="math-question tabular" id="math-question-text">8 × 7 = ?</div>
+                <div style="margin:10px 0 6px;">
+                  <div class="math-answer-slot tabular" id="math-answer-slot">?</div>
+                </div>
+                <div class="math-feedback" id="math-feedback" aria-live="polite"></div>
+              </div>
+
+              <div id="math-result-view" style="display:none; width:100%;">
+                <h3 style="margin:0; font-size:1.15rem;" id="math-result-title">时间到！热身完成</h3>
+                <p style="margin:6px 0 10px; font-size:0.9rem; color:var(--text-secondary);" id="math-result-stats"></p>
+                <div id="math-mistakes-wrap" style="display:none; margin-bottom:12px;">
+                  <div style="font-size:0.82rem; font-weight:700; text-align:left; color:var(--text-secondary);">本轮错题即时复盘：</div>
+                  <ul class="mistake-list" id="math-mistakes-list"></ul>
+                </div>
+                <button type="button" class="btn btn-primary btn-full" id="btn-math-restart">再来一局</button>
+              </div>
+            </div>
+
+            <!-- Integrated Touch Number Pad (Active during game) -->
+            <div id="math-pad-wrap" style="display:none; margin-top:12px;">
+              <div class="math-numpad" id="math-numpad">
+                <button type="button" class="math-key" data-mkey="1">1</button>
+                <button type="button" class="math-key" data-mkey="2">2</button>
+                <button type="button" class="math-key" data-mkey="3">3</button>
+                <button type="button" class="math-key" data-mkey="4">4</button>
+                <button type="button" class="math-key" data-mkey="5">5</button>
+                <button type="button" class="math-key" data-mkey="6">6</button>
+                <button type="button" class="math-key" data-mkey="7">7</button>
+                <button type="button" class="math-key" data-mkey="8">8</button>
+                <button type="button" class="math-key" data-mkey="9">9</button>
+                <button type="button" class="math-key" data-mkey="del" aria-label="删除"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg></button>
+                <button type="button" class="math-key" data-mkey="0">0</button>
+                <button type="button" class="math-key submit" data-mkey="go">确认</button>
+              </div>
+              <button type="button" class="btn btn-outline btn-full" id="btn-math-stop" style="margin-top:8px; font-size:0.84rem;">提前结束本局</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+         BOTTOM QUICK NAVIGATION BAR
+         ====================================================================== -->
+    <nav class="bottom-nav" aria-label="快捷工具导航">
+      <button type="button" class="nav-item active" data-nav="home" aria-current="page">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+          <polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+        <span>主页</span>
+      </button>
+
+      <button type="button" class="nav-item" data-nav="homework">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 11l3 3L22 4"/>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+        </svg>
+        <span>功课</span>
+      </button>
+
+      <button type="button" class="nav-item" data-nav="dictation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+          <line x1="12" y1="19" x2="12" y2="22"/>
+        </svg>
+        <span>听写</span>
+      </button>
+
+      <button type="button" class="nav-item" data-nav="calc">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="2" width="16" height="20" rx="2"/>
+          <line x1="8" y1="6" x2="16" y2="6"/>
+          <line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/>
+          <line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/>
+        </svg>
+        <span>计算</span>
+      </button>
+
+      <button type="button" class="nav-item" data-nav="convert">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/>
+          <path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/>
+        </svg>
+        <span>换算</span>
+      </button>
+
+      <button type="button" class="nav-item" data-nav="scratch">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 20h9"/>
+          <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+        </svg>
+        <span>草稿</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Report Preview Modal -->
+  <div class="modal-backdrop" id="report-modal" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+    <div class="modal-sheet">
+      <div class="card-header" style="margin-bottom:0;">
+        <h2 class="section-title" id="report-modal-title">今日学习打卡报告</h2>
+        <button type="button" class="icon-btn" id="btn-close-modal" aria-label="关闭弹窗">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <textarea class="report-preview" id="report-textarea" readonly aria-label="学习打卡报告内容"></textarea>
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn btn-primary btn-full" id="btn-modal-copy">复制到剪贴板</button>
+        <button type="button" class="btn btn-secondary" id="btn-modal-done">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Register offline Service Worker when hosted on HTTPS / localhost
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+
+      /* ======================================================================
+         0. Storage, Date, Clipboard & Toast Utilities
+         ====================================================================== */
+      const KEYS = {
+        theme: 'ssd_v1_theme',
+        sound: 'ssd_v1_sound',
+        focus: 'ssd_v1_focus',
+        homework: 'ssd_v1_homework',
+        words: 'ssd_v1_words',
+        calcHist: 'ssd_v1_calc_hist',
+        mathBest: 'ssd_v1_math_best'
+      };
+
+      function getLocalDateKey() {
+        const d = new Date();
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}-${m}-${day}`;
+      }
+
+      function formatChineseDate() {
+        const d = new Date();
+        const days = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+        return `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日（${days[d.getDay()]}）`;
+      }
+
+      function formatShortHeaderDate() {
+        const d = new Date();
+        const days = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+        return `${d.getMonth() + 1}月${d.getDate()}日 ${days[d.getDay()]}`;
+      }
+
+      function loadJSON(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (raw === null) return fallback;
+          return JSON.parse(raw);
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function saveJSON(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {
+          // Ignore storage quota or private-mode restrictions gracefully
+        }
+      }
+
+      function uid() {
+        return Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+      }
+
+      let toastTimer = null;
+      const toastEl = document.getElementById('toast');
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('show');
+        }, 2300);
+      }
+
+      async function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch (e) {
+            // Fall through to legacy textarea copy
+          }
+        }
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          return ok;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function formatCleanNum(n) {
+        if (!Number.isFinite(n)) return '';
+        if (Math.abs(n) < 1e-12) return '0';
+        const rounded = Number(n.toPrecision(12));
+        if (Math.abs(rounded) >= 1e12 || (Math.abs(rounded) > 0 && Math.abs(rounded) < 1e-6)) {
+          return rounded.toExponential(6).replace(/\.?0+e/, 'e');
+        }
+        let s = rounded.toString();
+        if (s.includes('.')) {
+          s = s.replace(/(\.\d*?[1-9])0+$/, '$1').replace(/\.0+$/, '');
+        }
+        return s;
+      }
+
+      /* ======================================================================
+         1. Web Audio API Gentle Sound Synthesizer (Zero External Audio)
+         ====================================================================== */
+      let soundEnabled = loadJSON(KEYS.sound, true);
+      let audioCtx = null;
+
+      function ensureAudioCtx() {
+        if (!soundEnabled) return null;
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return null;
+          if (!audioCtx) audioCtx = new AC();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          return audioCtx;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function playTone(freq, startOffset, duration, gainPeak, type = 'sine') {
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime + startOffset;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(gainPeak, now + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + duration + 0.02);
+      }
+
+      const Sound = {
+        timerDone() {
+          // Gentle marimba/chime chord arpeggio (C5 E5 G5 C6, repeated softly)
+          const notes = [523.25, 659.25, 783.99, 1046.5];
+          notes.forEach((f, i) => playTone(f, i * 0.14, 0.75, 0.14, 'sine'));
+          notes.forEach((f, i) => playTone(f, 0.75 + i * 0.14, 0.9, 0.1, 'triangle'));
+        },
+        checkDone() {
+          playTone(587.33, 0, 0.14, 0.11, 'sine');
+          playTone(880.0, 0.07, 0.24, 0.11, 'sine');
+        },
+        mathCorrect(combo) {
+          const base = 523.25 * Math.pow(1.045, Math.min(combo, 10));
+          playTone(base, 0, 0.12, 0.1, 'sine');
+          playTone(base * 1.25, 0.06, 0.18, 0.1, 'sine');
+        },
+        mathWrong() {
+          playTone(220, 0, 0.18, 0.11, 'triangle');
+          playTone(185, 0.08, 0.22, 0.09, 'triangle');
+        }
+      };
+
+      const btnSoundToggle = document.getElementById('btn-sound-toggle');
+      const iconSoundOn = document.getElementById('icon-sound-on');
+      const iconSoundOff = document.getElementById('icon-sound-off');
+
+      function updateSoundUI() {
+        btnSoundToggle.setAttribute('aria-pressed', String(soundEnabled));
+        iconSoundOn.style.display = soundEnabled ? '' : 'none';
+        iconSoundOff.style.display = soundEnabled ? 'none' : '';
+      }
+      updateSoundUI();
+
+      btnSoundToggle.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        saveJSON(KEYS.sound, soundEnabled);
+        updateSoundUI();
+        if (soundEnabled) {
+          Sound.checkDone();
+          showToast('已开启轻柔提示音');
+        } else {
+          showToast('已静音提示音');
+        }
+      });
+
+      /* ======================================================================
+         2. Theme Switching (护眼纸张 / 夜间暗黑 / 清新豆绿)
+         ====================================================================== */
+      const THEMES = [
+        { id: 'paper', label: '护眼纸张', color: '#F7F5EE' },
+        { id: 'dark',  label: '夜间暗黑', color: '#171A19' },
+        { id: 'green', label: '清新豆绿', color: '#E3EDCD' }
+      ];
+
+      let currentTheme = loadJSON(KEYS.theme, 'paper');
+      if (!THEMES.some(t => t.id === currentTheme)) currentTheme = 'paper';
+
+      const btnThemeToggle = document.getElementById('btn-theme-toggle');
+      const labelTheme = document.getElementById('label-theme');
+      const iconTheme = document.getElementById('icon-theme');
+      const metaThemeColor = document.getElementById('meta-theme-color');
+      const dotInk = document.getElementById('dot-ink');
+
+      function getThemeIconPath(id) {
+        if (id === 'dark') {
+          return '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+        }
+        if (id === 'green') {
+          return '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>';
+        }
+        return '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>';
+      }
+
+      let redrawCanvasRef = null;
+
+      function applyTheme(themeId, notify) {
+        currentTheme = themeId;
+        const info = THEMES.find(t => t.id === themeId) || THEMES[0];
+        document.documentElement.setAttribute('data-theme', info.id);
+        labelTheme.textContent = info.label;
+        iconTheme.innerHTML = getThemeIconPath(info.id);
+        metaThemeColor.setAttribute('content', info.color);
+        dotInk.style.background = info.id === 'dark' ? '#ECEBE3' : '#232826';
+        saveJSON(KEYS.theme, info.id);
+        if (typeof redrawCanvasRef === 'function') redrawCanvasRef();
+        if (notify) showToast(`已切换：${info.label}`);
+      }
+
+      applyTheme(currentTheme, false);
+      btnThemeToggle.addEventListener('click', () => {
+        const idx = THEMES.findIndex(t => t.id === currentTheme);
+        const next = THEMES[(idx + 1) % THEMES.length];
+        applyTheme(next.id, true);
+      });
+
+      /* ======================================================================
+         3. Navigation & View Controller
+         ====================================================================== */
+      document.getElementById('header-date').textContent = formatShortHeaderDate();
+
+      let currentView = 'home';
+      const views = {
+        home: document.getElementById('view-home'),
+        homework: document.getElementById('view-homework'),
+        dictation: document.getElementById('view-dictation'),
+        calc: document.getElementById('view-calc'),
+        convert: document.getElementById('view-convert'),
+        scratch: document.getElementById('view-scratch')
+      };
+      const navItems = document.querySelectorAll('.nav-item');
+      const miniFocusBar = document.getElementById('mini-focus-bar');
+
+      let resizeCanvasRef = null;
+
+      function switchView(target) {
+        if (!views[target]) return;
+        currentView = target;
+        Object.keys(views).forEach(k => {
+          views[k].classList.toggle('active', k === target);
+        });
+        navItems.forEach(btn => {
+          const isAct = btn.dataset.nav === target;
+          btn.classList.toggle('active', isAct);
+          if (isAct) btn.setAttribute('aria-current', 'page');
+          else btn.removeAttribute('aria-current');
+        });
+        miniFocusBar.classList.toggle('visible', target !== 'home');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        if (target === 'scratch' && typeof resizeCanvasRef === 'function') {
+          requestAnimationFrame(resizeCanvasRef);
+        }
+      }
+
+      navItems.forEach(btn => {
+        btn.addEventListener('click', () => switchView(btn.dataset.nav));
+      });
+
+      document.querySelectorAll('[data-nav-target]').forEach(card => {
+        card.addEventListener('click', () => switchView(card.dataset.navTarget));
+      });
+
+      document.getElementById('btn-mini-open-home').addEventListener('click', () => switchView('home'));
+
+      /* ======================================================================
+         4. MODULE 1: Focus Timer & UASA Exam Countdown
+         ====================================================================== */
+      const RING_CIRC = 2 * Math.PI * 46; // 289.0265
+
+      function loadFocusData() {
+        const today = getLocalDateKey();
+        const saved = loadJSON(KEYS.focus, null);
+        if (!saved || saved.date !== today) {
+          return { date: today, todayMinutes: 0, sessionsToday: 0 };
+        }
+        return saved;
+      }
+
+      let focusStats = loadFocusData();
+      saveJSON(KEYS.focus, focusStats);
+
+      const timerState = {
+        mode: 'focus', // 'focus' | 'break' | 'exam' | 'custom'
+        totalMs: 25 * 60 * 1000,
+        remainingMs: 25 * 60 * 1000,
+        running: false,
+        endAt: 0,
+        intervalId: null
+      };
+
+      const timerDisplay = document.getElementById('timer-display');
+      const timerStatusText = document.getElementById('timer-status-text');
+      const timerRing = document.getElementById('timer-ring');
+      const todayFocusBadge = document.getElementById('today-focus-badge');
+      const btnTimerStart = document.getElementById('btn-timer-start');
+      const labelTimerStart = document.getElementById('label-timer-start');
+      const iconTimerPlay = document.getElementById('icon-timer-play');
+      const iconTimerPause = document.getElementById('icon-timer-pause');
+      const btnTimerReset = document.getElementById('btn-timer-reset');
+      const btnTimerLogEarly = document.getElementById('btn-timer-log-early');
+      const inputCustomMin = document.getElementById('input-custom-min');
+      const btnSetCustomMin = document.getElementById('btn-set-custom-min');
+      const presetChips = document.querySelectorAll('.preset-chip');
+
+      const miniTimerDisplay = document.getElementById('mini-timer-display');
+      const miniTimerMeta = document.getElementById('mini-timer-meta');
+      const miniFocusProgress = document.getElementById('mini-focus-progress');
+      const btnMiniToggle = document.getElementById('btn-mini-toggle');
+
+      function modeLabelText(mode, running) {
+        if (mode === 'break') return running ? '护眼休息中' : '准备休息';
+        if (mode === 'exam') return running ? 'UASA 模拟考中' : 'UASA 模拟考';
+        return running ? '专心学习中' : '准备专注';
+      }
+
+      function formatMMSS(ms) {
+        const totalSec = Math.ceil(Math.max(0, ms) / 1000);
+        const mins = Math.floor(totalSec / 60);
+        const secs = totalSec % 60;
+        return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+      }
+
+      function ensureFreshDateStats() {
+        const today = getLocalDateKey();
+        if (focusStats.date !== today) {
+          focusStats = { date: today, todayMinutes: 0, sessionsToday: 0 };
+          saveJSON(KEYS.focus, focusStats);
+        }
+      }
+
+      function renderTimer() {
+        ensureFreshDateStats();
+        const timeStr = formatMMSS(timerState.remainingMs);
+        timerDisplay.textContent = timeStr;
+        miniTimerDisplay.textContent = timeStr;
+
+        const ratio = timerState.totalMs > 0 ? (timerState.remainingMs / timerState.totalMs) : 0;
+        const offset = RING_CIRC * (1 - ratio);
+        timerRing.style.strokeDasharray = String(RING_CIRC);
+        timerRing.style.strokeDashoffset = String(offset);
+        miniFocusProgress.style.width = `${Math.round((1 - ratio) * 100)}%`;
+
+        timerStatusText.textContent = modeLabelText(timerState.mode, timerState.running);
+        todayFocusBadge.textContent = `今日 ${focusStats.todayMinutes} 分钟`;
+
+        const shortMode = timerState.mode === 'break' ? '休息' : (timerState.mode === 'exam' ? '模拟考' : '专注');
+        miniTimerMeta.textContent = `${shortMode} · 今日 ${focusStats.todayMinutes} 分钟`;
+
+        if (timerState.running) {
+          labelTimerStart.textContent = '暂停';
+          iconTimerPlay.style.display = 'none';
+          iconTimerPause.style.display = '';
+          btnMiniToggle.textContent = '暂停';
+          btnMiniToggle.classList.add('paused-style');
+        } else {
+          const started = timerState.remainingMs < timerState.totalMs && timerState.remainingMs > 0;
+          labelTimerStart.textContent = started ? '继续专注' : (timerState.mode === 'break' ? '开始休息' : '开始专注');
+          iconTimerPlay.style.display = '';
+          iconTimerPause.style.display = 'none';
+          btnMiniToggle.textContent = started ? '继续' : '开始';
+          btnMiniToggle.classList.remove('paused-style');
+        }
+
+        // Show early-log option when paused after >= 1 elapsed minute on study modes
+        const elapsedMins = Math.floor((timerState.totalMs - timerState.remainingMs) / 60000);
+        const canLogEarly = !timerState.running && timerState.mode !== 'break' && elapsedMins >= 1 && timerState.remainingMs > 0;
+        btnTimerLogEarly.style.display = canLogEarly ? '' : 'none';
+        if (canLogEarly) {
+          btnTimerLogEarly.textContent = `提前结算（+${elapsedMins} 分钟）`;
+        }
+      }
+
+      function stopTimerInterval() {
+        if (timerState.intervalId) {
+          clearInterval(timerState.intervalId);
+          timerState.intervalId = null;
+        }
+        timerState.running = false;
+      }
+
+      function completeTimerSession() {
+        stopTimerInterval();
+        timerState.remainingMs = 0;
+        Sound.timerDone();
+
+        if (timerState.mode !== 'break') {
+          ensureFreshDateStats();
+          const mins = Math.max(1, Math.round(timerState.totalMs / 60000));
+          focusStats.todayMinutes += mins;
+          focusStats.sessionsToday += 1;
+          saveJSON(KEYS.focus, focusStats);
+          showToast(`太棒了！完成 ${mins} 分钟专注，今日累计 ${focusStats.todayMinutes} 分钟`);
+        } else {
+          showToast('休息结束啦，准备开启下一轮专注吧！');
+        }
+        renderTimer();
+      }
+
+      function tickTimer() {
+        if (!timerState.running) return;
+        const left = timerState.endAt - Date.now();
+        if (left <= 0) {
+          completeTimerSession();
+        } else {
+          timerState.remainingMs = left;
+          renderTimer();
+        }
+      }
+
+      function toggleTimer() {
+        ensureAudioCtx();
+        if (timerState.running) {
+          timerState.remainingMs = Math.max(0, timerState.endAt - Date.now());
+          stopTimerInterval();
+          renderTimer();
+        } else {
+          if (timerState.remainingMs <= 0) {
+            timerState.remainingMs = timerState.totalMs;
+          }
+          timerState.running = true;
+          timerState.endAt = Date.now() + timerState.remainingMs;
+          timerState.intervalId = setInterval(tickTimer, 250);
+          renderTimer();
+        }
+      }
+
+      function setTimerDuration(minutes, mode) {
+        stopTimerInterval();
+        const clamped = Math.min(180, Math.max(1, Math.round(minutes)));
+        timerState.mode = mode;
+        timerState.totalMs = clamped * 60 * 1000;
+        timerState.remainingMs = timerState.totalMs;
+        inputCustomMin.value = String(clamped);
+
+        presetChips.forEach(chip => {
+          const isMatch = Number(chip.dataset.presetMin) === clamped && chip.dataset.presetMode === mode;
+          chip.classList.toggle('active', isMatch);
+        });
+        renderTimer();
+      }
+
+      btnTimerStart.addEventListener('click', toggleTimer);
+      btnMiniToggle.addEventListener('click', toggleTimer);
+
+      btnTimerReset.addEventListener('click', () => {
+        stopTimerInterval();
+        timerState.remainingMs = timerState.totalMs;
+        renderTimer();
+        showToast('计时器已重置');
+      });
+
+      btnTimerLogEarly.addEventListener('click', () => {
+        const elapsedMins = Math.floor((timerState.totalMs - timerState.remainingMs) / 60000);
+        if (elapsedMins < 1) return;
+        ensureFreshDateStats();
+        focusStats.todayMinutes += elapsedMins;
+        focusStats.sessionsToday += 1;
+        saveJSON(KEYS.focus, focusStats);
+        timerState.remainingMs = timerState.totalMs;
+        Sound.checkDone();
+        renderTimer();
+        showToast(`已记录 ${elapsedMins} 分钟专注时长！`);
+      });
+
+      presetChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          setTimerDuration(Number(chip.dataset.presetMin), chip.dataset.presetMode);
+        });
+      });
+
+      btnSetCustomMin.addEventListener('click', () => {
+        const val = parseInt(inputCustomMin.value, 10);
+        if (!Number.isFinite(val) || val < 1 || val > 180) {
+          showToast('请输入 1 至 180 之间的分钟数');
+          return;
+        }
+        setTimerDuration(val, 'custom');
+        showToast(`已设定 ${val} 分钟倒计时`);
+      });
+
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && timerState.running) tickTimer();
+      });
+
+      renderTimer();
+
+      /* ======================================================================
+         5. MODULE 2: Homework To-Do + WhatsApp Check-In Report
+         ====================================================================== */
+      const SUBJECTS = {
+        bc:    { label: '华文',    cls: 'subj-bc' },
+        bm:    { label: '国语 BM', cls: 'subj-bm' },
+        bi:    { label: '英文',    cls: 'subj-bi' },
+        math:  { label: '数学',    cls: 'subj-math' },
+        sci:   { label: '科学',    cls: 'subj-sci' },
+        other: { label: '其他',    cls: 'subj-other' }
+      };
+
+      const DEFAULT_HOMEWORK = [
+        { id: uid(), subject: 'bc',   text: '复习华文第 8 课生字与理解题', done: false },
+        { id: uid(), subject: 'math', text: '完成数学分数与小数应用题（5题）', done: false },
+        { id: uid(), subject: 'bm',   text: '背诵国语 BM Karangan 常用优美句子', done: false }
+      ];
+
+      let homeworkList = loadJSON(KEYS.homework, null);
+      if (!Array.isArray(homeworkList)) {
+        homeworkList = DEFAULT_HOMEWORK;
+        saveJSON(KEYS.homework, homeworkList);
+      }
+
+      let selectedSubject = 'bc';
+      let hwFilter = 'all';
+
+      const subjectBtns = document.querySelectorAll('#subject-selector .subject-chip');
+      const hwForm = document.getElementById('hw-form');
+      const inputHwText = document.getElementById('input-hw-text');
+      const hwListEl = document.getElementById('hw-list');
+      const hwProgressLabel = document.getElementById('hw-progress-label');
+      const hwProgressFill = document.getElementById('hw-progress-fill');
+      const btnHwClearDone = document.getElementById('btn-hw-clear-done');
+      const hwFilterBtns = document.querySelectorAll('[data-hw-filter]');
+
+      const wHwBadge = document.getElementById('w-hw-badge');
+      const wHwPreview = document.getElementById('w-hw-preview');
+      const homeSummaryBadge = document.getElementById('home-summary-badge');
+
+      subjectBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedSubject = btn.dataset.subject;
+          subjectBtns.forEach(b => {
+            const act = b.dataset.subject === selectedSubject;
+            b.classList.toggle('active', act);
+            b.setAttribute('aria-checked', String(act));
+          });
+        });
+      });
+
+      hwFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          hwFilter = btn.dataset.hwFilter;
+          hwFilterBtns.forEach(b => b.classList.toggle('active', b.dataset.hwFilter === hwFilter));
+          renderHomework();
+        });
+      });
+
+      function renderHomework(animatedId) {
+        const total = homeworkList.length;
+        const doneCount = homeworkList.filter(i => i.done).length;
+        const pendingCount = total - doneCount;
+        const pct = total > 0 ? Math.round((doneCount / total) * 100) : 0;
+
+        hwProgressLabel.textContent = `${doneCount} / ${total} 完成`;
+        hwProgressFill.style.width = `${pct}%`;
+        btnHwClearDone.disabled = doneCount === 0;
+        btnHwClearDone.textContent = doneCount > 0 ? `清除已完成 (${doneCount})` : '清除已完成';
+
+        // Update Home Widget live summary
+        wHwBadge.textContent = pendingCount > 0 ? `待做 ${pendingCount}` : (total > 0 ? '全部完成' : '暂无功课');
+        homeSummaryBadge.textContent = `功课 ${doneCount}/${total}`;
+        const firstPending = homeworkList.find(i => !i.done);
+        if (firstPending) {
+          const sInfo = SUBJECTS[firstPending.subject] || SUBJECTS.other;
+          wHwPreview.textContent = `[${sInfo.label}] ${firstPending.text}`;
+        } else if (total > 0) {
+          wHwPreview.textContent = '太棒了！今日功课已全部打勾';
+        } else {
+          wHwPreview.textContent = '点击添加今天的各科功课';
+        }
+
+        const visible = homeworkList.filter(item => {
+          if (hwFilter === 'pending') return !item.done;
+          if (hwFilter === 'done') return item.done;
+          return true;
+        });
+
+        hwListEl.innerHTML = '';
+        if (visible.length === 0) {
+          const empty = document.createElement('li');
+          empty.className = 'empty-state';
+          empty.innerHTML = `<p>${hwFilter === 'done' ? '还没有已完成的功课，继续加油！' : (hwFilter === 'pending' && total > 0 ? '所有功课都已完成啦！' : '清单空空的，在上方添加今天的功课吧。')}</p>`;
+          hwListEl.appendChild(empty);
+          return;
+        }
+
+        visible.forEach(item => {
+          const sInfo = SUBJECTS[item.subject] || SUBJECTS.other;
+          const li = document.createElement('li');
+          li.className = 'hw-item' + (item.done ? ' done' : '') + (item.id === animatedId ? ' pop-anim' : '');
+
+          const checkBtn = document.createElement('button');
+          checkBtn.type = 'button';
+          checkBtn.className = 'hw-check-btn';
+          checkBtn.setAttribute('aria-label', item.done ? `取消完成：${item.text}` : `标记完成：${item.text}`);
+          checkBtn.innerHTML = `<span class="hw-check-box">${item.done ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>' : ''}</span>`;
+
+          const body = document.createElement('div');
+          body.className = 'hw-body';
+
+          const tag = document.createElement('span');
+          tag.className = `hw-tag ${sInfo.cls}`;
+          tag.textContent = sInfo.label;
+
+          const textSpan = document.createElement('span');
+          textSpan.className = 'hw-text';
+          textSpan.textContent = item.text;
+
+          body.appendChild(tag);
+          body.appendChild(textSpan);
+
+          const toggleFn = () => {
+            item.done = !item.done;
+            saveJSON(KEYS.homework, homeworkList);
+            if (item.done) Sound.checkDone();
+            renderHomework(item.id);
+          };
+          checkBtn.addEventListener('click', toggleFn);
+          body.addEventListener('click', toggleFn);
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'hw-del-btn';
+          delBtn.setAttribute('aria-label', `删除功课：${item.text}`);
+          delBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+          delBtn.addEventListener('click', () => {
+            homeworkList = homeworkList.filter(h => h.id !== item.id);
+            saveJSON(KEYS.homework, homeworkList);
+            renderHomework();
+          });
+
+          li.appendChild(checkBtn);
+          li.appendChild(body);
+          li.appendChild(delBtn);
+          hwListEl.appendChild(li);
+        });
+      }
+
+      hwForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const text = inputHwText.value.trim();
+        if (!text) {
+          showToast('请先输入功课内容');
+          inputHwText.focus();
+          return;
+        }
+        const newItem = { id: uid(), subject: selectedSubject, text, done: false };
+        homeworkList.unshift(newItem);
+        saveJSON(KEYS.homework, homeworkList);
+        inputHwText.value = '';
+        renderHomework(newItem.id);
+        showToast('已添加到功课清单');
+      });
+
+      btnHwClearDone.addEventListener('click', () => {
+        const before = homeworkList.length;
+        homeworkList = homeworkList.filter(i => !i.done);
+        const removed = before - homeworkList.length;
+        if (removed > 0) {
+          saveJSON(KEYS.homework, homeworkList);
+          renderHomework();
+          showToast(`已清除 ${removed} 项已完成功课`);
+        }
+      });
+
+      function buildDailyReport() {
+        ensureFreshDateStats();
+        const total = homeworkList.length;
+        const doneItems = homeworkList.filter(i => i.done);
+        const pendingItems = homeworkList.filter(i => !i.done);
+        const pct = total > 0 ? Math.round((doneItems.length / total) * 100) : 0;
+
+        const lines = [
+          '📚【今日学习打卡报告】',
+          `📅 日期：${formatChineseDate()}`,
+          `⏱️ 专注时长：${focusStats.todayMinutes} 分钟（完成 ${focusStats.sessionsToday} 次专注）`,
+          `✅ 功课进度：已完成 ${doneItems.length} / ${total} 项${total > 0 ? `（${pct}%）` : ''}`
+        ];
+
+        if (doneItems.length > 0) {
+          lines.push('', '【已完成功课】');
+          doneItems.forEach(item => {
+            const s = (SUBJECTS[item.subject] || SUBJECTS.other).label;
+            lines.push(`☑ [${s}] ${item.text}`);
+          });
+        }
+
+        if (pendingItems.length > 0) {
+          lines.push('', '【待完成功课】');
+          pendingItems.forEach(item => {
+            const s = (SUBJECTS[item.subject] || SUBJECTS.other).label;
+            lines.push(`☐ [${s}] ${item.text}`);
+          });
+        }
+
+        if (total === 0) {
+          lines.push('', '📝 今日尚未登记功课项目');
+        }
+
+        lines.push('', '💪 继续保持专注，备战 UASA！');
+        return lines.join('\n');
+      }
+
+      const reportModal = document.getElementById('report-modal');
+      const reportTextarea = document.getElementById('report-textarea');
+
+      async function handleCopyReport() {
+        const text = buildDailyReport();
+        const ok = await copyText(text);
+        if (ok) {
+          showToast('打卡报告已复制！可直接粘贴到 WhatsApp');
+        } else {
+          reportTextarea.value = text;
+          reportModal.classList.add('open');
+          showToast('请长按或点击下方按钮复制报告');
+        }
+      }
+
+      document.getElementById('btn-home-copy-report').addEventListener('click', handleCopyReport);
+      document.getElementById('btn-hw-copy-report').addEventListener('click', handleCopyReport);
+      document.getElementById('btn-hw-preview-report').addEventListener('click', () => {
+        reportTextarea.value = buildDailyReport();
+        reportModal.classList.add('open');
+      });
+      document.getElementById('btn-modal-copy').addEventListener('click', async () => {
+        const ok = await copyText(reportTextarea.value);
+        showToast(ok ? '已复制到剪贴板！' : '请手动全选文本框复制');
+        if (ok) reportModal.classList.remove('open');
+      });
+      const closeModal = () => reportModal.classList.remove('open');
+      document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+      document.getElementById('btn-modal-done').addEventListener('click', closeModal);
+      reportModal.addEventListener('click', e => {
+        if (e.target === reportModal) closeModal();
+      });
+
+      renderHomework();
+
+      /* ======================================================================
+         6. MODULE 3: Trilingual Word & TTS Helper (华 / 国语 BM / 英文)
+         ====================================================================== */
+      const LANG_LABELS = {
+        'zh-CN': { short: '华文', cls: 'subj-bc' },
+        'ms-MY': { short: '国语 BM', cls: 'subj-bm' },
+        'en-GB': { short: '英文 UK', cls: 'subj-bi' },
+        'en-US': { short: '英文 US', cls: 'subj-bi' }
+      };
+
+      const DEFAULT_WORDS = [
+        { id: uid(), text: '一丝不苟', lang: 'zh-CN', note: '形容做事非常认真细心' },
+        { id: uid(), text: '迫不及待', lang: 'zh-CN', note: '急切得不能等待' },
+        { id: uid(), text: 'bertanggungjawab', lang: 'ms-MY', note: '负责任的' },
+        { id: uid(), text: 'mengusahakan', lang: 'ms-MY', note: '努力经营 / 致力于' },
+        { id: uid(), text: 'environment', lang: 'en-GB', note: '环境' },
+        { id: uid(), text: 'determination', lang: 'en-GB', note: '决心；毅力' }
+      ];
+
+      let wordBank = loadJSON(KEYS.words, null);
+      if (!Array.isArray(wordBank)) {
+        wordBank = DEFAULT_WORDS;
+        saveJSON(KEYS.words, wordBank);
+      }
+
+      let selectedLang = 'zh-CN';
+      let ttsRate = 1.0;
+      let wordFilter = 'all';
+      let dictationMode = false;
+      let revealedWordIds = new Set();
+      let quizOrder = [];
+      let quizIndex = 0;
+      let cachedVoices = [];
+
+      const ttsStatusBadge = document.getElementById('tts-status-badge');
+      const ttsLangBtns = document.querySelectorAll('#tts-lang-selector .lang-btn');
+      const ttsSpeedBtns = document.querySelectorAll('#tts-speed-selector .segmented-btn');
+      const inputTtsWord = document.getElementById('input-tts-word');
+      const inputTtsNote = document.getElementById('input-tts-note');
+      const btnTtsSpeak = document.getElementById('btn-tts-speak');
+      const btnTtsSave = document.getElementById('btn-tts-save');
+      const wordbankCount = document.getElementById('wordbank-count');
+      const wWordBadge = document.getElementById('w-word-badge');
+      const wordListEl = document.getElementById('word-list');
+      const wordFilterBtns = document.querySelectorAll('[data-word-filter]');
+      const btnDictationMode = document.getElementById('btn-dictation-mode');
+      const dictationQuizBox = document.getElementById('dictation-quiz-box');
+      const quizProgressText = document.getElementById('quiz-progress-text');
+      const inputQuizCheck = document.getElementById('input-quiz-check');
+      const quizFeedback = document.getElementById('quiz-feedback');
+
+      const hasTTS = typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+
+      function loadVoices() {
+        if (!hasTTS) {
+          ttsStatusBadge.textContent = '浏览器不支持语音';
+          return;
+        }
+        cachedVoices = window.speechSynthesis.getVoices() || [];
+        ttsStatusBadge.textContent = cachedVoices.length > 0 ? '语音就绪' : '系统语音';
+      }
+
+      if (hasTTS) {
+        loadVoices();
+        if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+          window.speechSynthesis.onvoiceschanged = loadVoices;
+        }
+      } else {
+        ttsStatusBadge.textContent = '语音不可用';
+      }
+
+      function pickVoice(langCode) {
+        if (!cachedVoices.length && hasTTS) cachedVoices = window.speechSynthesis.getVoices() || [];
+        const lower = langCode.toLowerCase();
+        const prefix = lower.split('-')[0];
+        let v = cachedVoices.find(voice => voice.lang && voice.lang.toLowerCase() === lower);
+        if (!v) v = cachedVoices.find(voice => voice.lang && voice.lang.toLowerCase().startsWith(prefix));
+        return v || null;
+      }
+
+      function speakText(text, langCode, customRate) {
+        const clean = (text || '').trim();
+        if (!clean) {
+          showToast('请先输入要朗读的生词或句子');
+          return;
+        }
+        if (!hasTTS) {
+          showToast('当前浏览器不支持原生语音朗读（请使用 Chrome / Safari）');
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const rate = typeof customRate === 'number' ? customRate : ttsRate;
+          setTimeout(() => {
+            const utter = new SpeechSynthesisUtterance(clean);
+            utter.lang = langCode;
+            utter.rate = rate;
+            utter.pitch = 1.0;
+            const voice = pickVoice(langCode);
+            if (voice) utter.voice = voice;
+
+            utter.onstart = () => {
+              ttsStatusBadge.textContent = rate < 1 ? '慢速朗读中…' : '朗读中…';
+              ttsStatusBadge.classList.add('speaking-pulse');
+            };
+            const doneFn = () => {
+              ttsStatusBadge.textContent = '语音就绪';
+              ttsStatusBadge.classList.remove('speaking-pulse');
+            };
+            utter.onend = doneFn;
+            utter.onerror = doneFn;
+            window.speechSynthesis.speak(utter);
+          }, 35);
+        } catch (e) {
+          showToast('朗读启动失败，请重试');
+        }
+      }
+
+      ttsLangBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedLang = btn.dataset.lang;
+          ttsLangBtns.forEach(b => {
+            const act = b.dataset.lang === selectedLang;
+            b.classList.toggle('active', act);
+            b.setAttribute('aria-checked', String(act));
+          });
+        });
+      });
+
+      ttsSpeedBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          ttsRate = parseFloat(btn.dataset.rate);
+          ttsSpeedBtns.forEach(b => b.classList.toggle('active', parseFloat(b.dataset.rate) === ttsRate));
+        });
+      });
+
+      btnTtsSpeak.addEventListener('click', () => {
+        speakText(inputTtsWord.value, selectedLang, ttsRate);
+      });
+
+      btnTtsSave.addEventListener('click', () => {
+        const text = inputTtsWord.value.trim();
+        if (!text) {
+          showToast('请先输入生词再存入词库');
+          inputTtsWord.focus();
+          return;
+        }
+        const note = inputTtsNote.value.trim();
+        const exists = wordBank.find(w => w.text.toLowerCase() === text.toLowerCase() && w.lang === selectedLang);
+        if (exists) {
+          exists.note = note || exists.note;
+          saveJSON(KEYS.words, wordBank);
+          renderWordBank();
+          showToast('该生词已在词库中，已更新备注');
+          return;
+        }
+        wordBank.unshift({ id: uid(), text, lang: selectedLang, note });
+        saveJSON(KEYS.words, wordBank);
+        inputTtsWord.value = '';
+        inputTtsNote.value = '';
+        rebuildQuizOrder();
+        renderWordBank();
+        Sound.checkDone();
+        showToast('已存入我的听写词库');
+      });
+
+      function getFilteredWords() {
+        return wordBank.filter(w => {
+          if (wordFilter === 'all') return true;
+          if (wordFilter === 'en') return w.lang === 'en-GB' || w.lang === 'en-US';
+          return w.lang === wordFilter;
+        });
+      }
+
+      function rebuildQuizOrder(shuffle) {
+        const list = getFilteredWords();
+        quizOrder = list.map(w => w.id);
+        if (shuffle) {
+          for (let i = quizOrder.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [quizOrder[i], quizOrder[j]] = [quizOrder[j], quizOrder[i]];
+          }
+        }
+        quizIndex = 0;
+        inputQuizCheck.value = '';
+        quizFeedback.textContent = '';
+        updateQuizUI();
+      }
+
+      function getCurrentQuizWord() {
+        if (!quizOrder.length) return null;
+        if (quizIndex >= quizOrder.length) quizIndex = 0;
+        return wordBank.find(w => w.id === quizOrder[quizIndex]) || null;
+      }
+
+      function updateQuizUI() {
+        const hasItems = quizOrder.length > 0;
+        dictationQuizBox.classList.toggle('active', dictationMode && hasItems);
+        if (!hasItems) return;
+        const cur = getCurrentQuizWord();
+        const lInfo = cur ? (LANG_LABELS[cur.lang] || LANG_LABELS['en-GB']) : LANG_LABELS['zh-CN'];
+        const hint = cur && cur.note ? ` · 提示：${cur.note}` : '';
+        quizProgressText.textContent = `听写自测：第 ${quizIndex + 1} / ${quizOrder.length} 词（${lInfo.short}）${hint}`;
+      }
+
+      wordFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          wordFilter = btn.dataset.wordFilter;
+          wordFilterBtns.forEach(b => b.classList.toggle('active', b.dataset.wordFilter === wordFilter));
+          rebuildQuizOrder(false);
+          renderWordBank();
+        });
+      });
+
+      btnDictationMode.addEventListener('click', () => {
+        dictationMode = !dictationMode;
+        btnDictationMode.setAttribute('aria-checked', String(dictationMode));
+        revealedWordIds.clear();
+        rebuildQuizOrder(false);
+        renderWordBank();
+        if (dictationMode) {
+          showToast('听写自测模式已开启：拼写已隐藏');
+        } else {
+          showToast('已恢复正常显示拼写');
+        }
+      });
+
+      document.getElementById('btn-quiz-shuffle').addEventListener('click', () => {
+        rebuildQuizOrder(true);
+        showToast('已随机打乱听写顺序');
+      });
+
+      document.getElementById('btn-quiz-play').addEventListener('click', () => {
+        const cur = getCurrentQuizWord();
+        if (cur) speakText(cur.text, cur.lang, ttsRate);
+      });
+
+      document.getElementById('btn-quiz-slow').addEventListener('click', () => {
+        const cur = getCurrentQuizWord();
+        if (cur) speakText(cur.text, cur.lang, 0.7);
+      });
+
+      document.getElementById('btn-quiz-next').addEventListener('click', () => {
+        if (!quizOrder.length) return;
+        quizIndex = (quizIndex + 1) % quizOrder.length;
+        inputQuizCheck.value = '';
+        quizFeedback.textContent = '';
+        updateQuizUI();
+        const cur = getCurrentQuizWord();
+        if (cur) speakText(cur.text, cur.lang, ttsRate);
+      });
+
+      document.getElementById('btn-quiz-verify').addEventListener('click', () => {
+        const cur = getCurrentQuizWord();
+        if (!cur) return;
+        const userAns = inputQuizCheck.value.trim();
+        if (!userAns) {
+          showToast('请先输入你的拼写答案');
+          return;
+        }
+        const ok = userAns.toLowerCase() === cur.text.trim().toLowerCase();
+        if (ok) {
+          Sound.checkDone();
+          quizFeedback.style.color = 'var(--success)';
+          quizFeedback.textContent = `全对！正确拼写：${cur.text}`;
+          revealedWordIds.add(cur.id);
+          renderWordBank();
+        } else {
+          Sound.mathWrong();
+          quizFeedback.style.color = 'var(--danger)';
+          quizFeedback.textContent = `还差一点，正确拼写是：${cur.text}`;
+        }
+      });
+
+      function renderWordBank() {
+        wordbankCount.textContent = `${wordBank.length} 词`;
+        wWordBadge.textContent = `${wordBank.length} 词`;
+
+        const list = getFilteredWords();
+        wordListEl.innerHTML = '';
+
+        if (list.length === 0) {
+          wordListEl.innerHTML = '<div class="empty-state"><p>当前分类还没有生词，请在上方录入并存入词库。</p></div>';
+          updateQuizUI();
+          return;
+        }
+
+        list.forEach(item => {
+          const lInfo = LANG_LABELS[item.lang] || { short: item.lang, cls: 'subj-other' };
+          const isMasked = dictationMode && !revealedWordIds.has(item.id);
+
+          const card = document.createElement('div');
+          card.className = 'word-card';
+
+          const top = document.createElement('div');
+          top.className = 'word-card-top';
+
+          const main = document.createElement('div');
+          main.className = 'word-main';
+
+          const tag = document.createElement('span');
+          tag.className = `hw-tag ${lInfo.cls}`;
+          tag.textContent = lInfo.short;
+          main.appendChild(tag);
+
+          const wordDiv = document.createElement('div');
+          wordDiv.style.marginTop = '4px';
+          if (isMasked) {
+            const mask = document.createElement('span');
+            mask.className = 'word-masked';
+            mask.textContent = '••••••（听写隐藏中）';
+            wordDiv.appendChild(mask);
+          } else {
+            const txt = document.createElement('div');
+            txt.className = 'word-text';
+            txt.textContent = item.text;
+            wordDiv.appendChild(txt);
+          }
+          main.appendChild(wordDiv);
+
+          if (item.note) {
+            const noteDiv = document.createElement('div');
+            noteDiv.className = 'word-note';
+            noteDiv.textContent = `提示：${item.note}`;
+            main.appendChild(noteDiv);
+          }
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'hw-del-btn';
+          delBtn.setAttribute('aria-label', `删除生词：${item.text}`);
+          delBtn.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+          delBtn.addEventListener('click', () => {
+            wordBank = wordBank.filter(w => w.id !== item.id);
+            saveJSON(KEYS.words, wordBank);
+            rebuildQuizOrder(false);
+            renderWordBank();
+          });
+
+          top.appendChild(main);
+          top.appendChild(delBtn);
+
+          const actions = document.createElement('div');
+          actions.className = 'word-card-actions';
+
+          const btnPlay = document.createElement('button');
+          btnPlay.type = 'button';
+          btnPlay.className = 'word-act-btn speak-btn';
+          btnPlay.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>朗读';
+          btnPlay.addEventListener('click', () => speakText(item.text, item.lang, ttsRate));
+
+          const btnSlow = document.createElement('button');
+          btnSlow.type = 'button';
+          btnSlow.className = 'word-act-btn';
+          btnSlow.textContent = '0.7x 慢读';
+          btnSlow.addEventListener('click', () => speakText(item.text, item.lang, 0.7));
+
+          actions.appendChild(btnPlay);
+          actions.appendChild(btnSlow);
+
+          if (dictationMode) {
+            const btnPeek = document.createElement('button');
+            btnPeek.type = 'button';
+            btnPeek.className = 'word-act-btn';
+            btnPeek.textContent = isMasked ? '核对拼写' : '再次隐藏';
+            btnPeek.addEventListener('click', () => {
+              if (revealedWordIds.has(item.id)) revealedWordIds.delete(item.id);
+              else revealedWordIds.add(item.id);
+              renderWordBank();
+            });
+            actions.appendChild(btnPeek);
+          }
+
+          card.appendChild(top);
+          card.appendChild(actions);
+          wordListEl.appendChild(card);
+        });
+
+        updateQuizUI();
+      }
+
+      rebuildQuizOrder(false);
+      renderWordBank();
+
+      /* ======================================================================
+         7. MODULE 4: Step-by-Step Calculator (Safe Recursive Descent Parser)
+         ====================================================================== */
+      let calcExpr = '';
+      let calcJustEvaluated = false;
+      let calcHistory = loadJSON(KEYS.calcHist, []);
+      if (!Array.isArray(calcHistory)) calcHistory = [];
+
+      const calcHistEl = document.getElementById('calc-history');
+      const calcExprEl = document.getElementById('calc-expr');
+      const calcPreviewEl = document.getElementById('calc-preview');
+      const wCalcPreview = document.getElementById('w-calc-preview');
+
+      // Safe math expression evaluator supporting + - × ÷ ( ) % decimals & unary -
+      function evaluateMathExpression(raw) {
+        const cleaned = raw
+          .replace(/\s+/g, '')
+          .replace(/×/g, '*')
+          .replace(/÷/g, '/')
+          .replace(/−/g, '-');
+        if (!cleaned) return { ok: false, empty: true };
+
+        // Tokenize
+        const tokens = [];
+        let i = 0;
+        while (i < cleaned.length) {
+          const ch = cleaned[i];
+          if (/[0-9.]/.test(ch)) {
+            let numStr = '';
+            let dotCount = 0;
+            while (i < cleaned.length && /[0-9.]/.test(cleaned[i])) {
+              if (cleaned[i] === '.') dotCount++;
+              if (dotCount > 1) return { ok: false, error: '小数点格式有误' };
+              numStr += cleaned[i++];
+            }
+            if (numStr === '.') return { ok: false, error: '算式不完整' };
+            tokens.push({ type: 'num', val: parseFloat(numStr) });
+          } else if ('+-*/()%'.includes(ch)) {
+            tokens.push({ type: 'op', val: ch });
+            i++;
+          } else {
+            return { ok: false, error: '包含无效符号' };
+          }
+        }
+
+        // Handle implicit multiplication e.g. 2(3+4) or (2+3)(4) or 50%2
+        const expanded = [];
+        for (let k = 0; k < tokens.length; k++) {
+          const cur = tokens[k];
+          const prev = expanded[expanded.length - 1];
+          if (prev) {
+            const prevEndsVal = prev.type === 'num' || (prev.type === 'op' && (prev.val === ')' || prev.val === '%'));
+            const curStartsVal = cur.type === 'num' || (cur.type === 'op' && cur.val === '(');
+            if (prevEndsVal && curStartsVal) {
+              expanded.push({ type: 'op', val: '*' });
+            }
+          }
+          expanded.push(cur);
+        }
+
+        let pos = 0;
+        const peek = () => expanded[pos] || null;
+        const consume = () => expanded[pos++];
+
+        function parseExpr() {
+          let left = parseTerm();
+          while (peek() && peek().type === 'op' && (peek().val === '+' || peek().val === '-')) {
+            const op = consume().val;
+            const right = parseTerm();
+            left = op === '+' ? left + right : left - right;
+          }
+          return left;
+        }
+
+        function parseTerm() {
+          let left = parseFactor();
+          while (peek() && peek().type === 'op' && (peek().val === '*' || peek().val === '/')) {
+            const op = consume().val;
+            const right = parseFactor();
+            if (op === '/') {
+              if (right === 0) throw new Error('DIV_ZERO');
+              left = left / right;
+            } else {
+              left = left * right;
+            }
+          }
+          return left;
+        }
+
+        function parseFactor() {
+          const t = peek();
+          if (!t) throw new Error('INCOMPLETE');
+          if (t.type === 'op' && (t.val === '+' || t.val === '-')) {
+            consume();
+            const val = parseFactor();
+            return t.val === '-' ? -val : val;
+          }
+          let val;
+          if (t.type === 'num') {
+            consume();
+            val = t.val;
+          } else if (t.type === 'op' && t.val === '(') {
+            consume();
+            val = parseExpr();
+            if (!peek() || peek().val !== ')') throw new Error('PAREN');
+            consume();
+          } else {
+            throw new Error('SYNTAX');
+          }
+          while (peek() && peek().type === 'op' && peek().val === '%') {
+            consume();
+            val = val / 100;
+          }
+          return val;
+        }
+
+        try {
+          const result = parseExpr();
+          if (pos !== expanded.length) return { ok: false, error: '算式不完整' };
+          if (!Number.isFinite(result)) return { ok: false, error: '数值超出范围' };
+          return { ok: true, value: result, formatted: formatCleanNum(result) };
+        } catch (err) {
+          if (err.message === 'DIV_ZERO') return { ok: false, error: '不能除以 0' };
+          return { ok: false, error: '' };
+        }
+      }
+
+      function prettyExpr(expr) {
+        return expr.replace(/([+\-×÷])/g, ' $1 ').replace(/\s+/g, ' ').trim();
+      }
+
+      function renderCalc() {
+        calcExprEl.textContent = calcExpr ? prettyExpr(calcExpr) : '0';
+        calcExprEl.scrollLeft = calcExprEl.scrollWidth;
+
+        if (!calcExpr) {
+          calcPreviewEl.textContent = '';
+          calcPreviewEl.classList.remove('err');
+        } else {
+          const res = evaluateMathExpression(calcExpr);
+          if (res.ok) {
+            calcPreviewEl.textContent = `= ${res.formatted}`;
+            calcPreviewEl.classList.remove('err');
+          } else if (res.error) {
+            calcPreviewEl.textContent = res.error;
+            calcPreviewEl.classList.add('err');
+          } else {
+            calcPreviewEl.textContent = '';
+            calcPreviewEl.classList.remove('err');
+          }
+        }
+
+        calcHistEl.innerHTML = '';
+        calcHistory.forEach(item => {
+          const row = document.createElement('div');
+          row.className = 'calc-hist-row';
+
+          const exprBtn = document.createElement('button');
+          exprBtn.type = 'button';
+          exprBtn.className = 'calc-hist-expr';
+          exprBtn.title = '点击引用此结果';
+          exprBtn.innerHTML = `${prettyExpr(item.expr)} = <strong>${item.result}</strong>`;
+          exprBtn.addEventListener('click', () => referenceCalcResult(item.result));
+
+          const acts = document.createElement('div');
+          acts.className = 'calc-hist-actions';
+
+          const useBtn = document.createElement('button');
+          useBtn.type = 'button';
+          useBtn.className = 'calc-mini-btn';
+          useBtn.textContent = '引用';
+          useBtn.addEventListener('click', () => referenceCalcResult(item.result));
+
+          const cpBtn = document.createElement('button');
+          cpBtn.type = 'button';
+          cpBtn.className = 'calc-mini-btn';
+          cpBtn.textContent = '复制';
+          cpBtn.addEventListener('click', async () => {
+            const ok = await copyText(`${prettyExpr(item.expr)} = ${item.result}`);
+            showToast(ok ? '已复制该条算式' : '复制失败');
+          });
+
+          acts.appendChild(useBtn);
+          acts.appendChild(cpBtn);
+          row.appendChild(exprBtn);
+          row.appendChild(acts);
+          calcHistEl.appendChild(row);
+        });
+        calcHistEl.scrollTop = calcHistEl.scrollHeight;
+
+        if (calcHistory.length > 0) {
+          const last = calcHistory[calcHistory.length - 1];
+          wCalcPreview.textContent = `${prettyExpr(last.expr)} = ${last.result}`;
+        } else {
+          wCalcPreview.textContent = '保留完整多步算式';
+        }
+      }
+
+      function referenceCalcResult(resStr) {
+        if (calcJustEvaluated || !calcExpr) {
+          calcExpr = resStr;
+          calcJustEvaluated = false;
+        } else {
+          const lastCh = calcExpr.slice(-1);
+          if ('+-×÷('.includes(lastCh)) {
+            calcExpr += resStr;
+          } else {
+            calcExpr = resStr;
+          }
+        }
+        renderCalc();
+        showToast(`已引用结果 ${resStr}`);
+      }
+
+      function calcInputVal(val) {
+        const isOp = '+-×÷'.includes(val);
+        if (calcJustEvaluated) {
+          if (isOp || val === '%') {
+            calcJustEvaluated = false;
+          } else {
+            calcExpr = '';
+            calcJustEvaluated = false;
+          }
+        }
+        if (isOp) {
+          if (!calcExpr && val !== '-') return;
+          const last = calcExpr.slice(-1);
+          if ('+-×÷'.includes(last)) {
+            calcExpr = calcExpr.slice(0, -1) + val;
+            renderCalc();
+            return;
+          }
+        }
+        if (val === '.') {
+          // Prevent multiple dots inside the current number segment
+          const parts = calcExpr.split(/[+\-×÷()%]/);
+          const lastNum = parts[parts.length - 1];
+          if (lastNum.includes('.')) return;
+          if (!lastNum) calcExpr += '0';
+        }
+        calcExpr += val;
+        renderCalc();
+      }
+
+      function calcEquals() {
+        if (!calcExpr) return;
+        const res = evaluateMathExpression(calcExpr);
+        if (!res.ok) {
+          showToast(res.error || '请检查算式是否完整');
+          return;
+        }
+        // Only push to history if expression had an operator or percent or parentheses
+        if (/[+\-×÷%()]/.test(calcExpr)) {
+          calcHistory.push({ id: uid(), expr: calcExpr, result: res.formatted });
+          if (calcHistory.length > 30) calcHistory = calcHistory.slice(-30);
+          saveJSON(KEYS.calcHist, calcHistory);
+        }
+        calcExpr = res.formatted;
+        calcJustEvaluated = true;
+        renderCalc();
+      }
+
+      document.querySelectorAll('[data-calc-val]').forEach(btn => {
+        btn.addEventListener('click', () => calcInputVal(btn.dataset.calcVal));
+      });
+
+      document.querySelectorAll('[data-calc-act]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const act = btn.dataset.calcAct;
+          if (act === 'ac') {
+            calcExpr = '';
+            calcJustEvaluated = false;
+            renderCalc();
+          } else if (act === 'del') {
+            calcExpr = calcExpr.slice(0, -1);
+            calcJustEvaluated = false;
+            renderCalc();
+          } else if (act === 'eq') {
+            calcEquals();
+          }
+        });
+      });
+
+      document.getElementById('btn-calc-copy').addEventListener('click', async () => {
+        const res = evaluateMathExpression(calcExpr);
+        const target = res.ok ? res.formatted : calcExpr;
+        if (!target) {
+          showToast('当前没有可复制的结果');
+          return;
+        }
+        const ok = await copyText(target);
+        showToast(ok ? `已复制：${target}` : '复制失败');
+      });
+
+      document.getElementById('btn-calc-clear-hist').addEventListener('click', () => {
+        if (!calcHistory.length) return;
+        calcHistory = [];
+        saveJSON(KEYS.calcHist, calcHistory);
+        renderCalc();
+        showToast('已清空计算历史');
+      });
+
+      renderCalc();
+
+      /* ======================================================================
+         8. MODULE 5: Primary Math & Science Unit Converter
+         ====================================================================== */
+      const UNIT_CATEGORIES = {
+        length: {
+          units: [
+            { id: 'km', symbol: 'km', name: '公里 / 千米', factor: 1000000 },
+            { id: 'm',  symbol: 'm',  name: '米',          factor: 1000 },
+            { id: 'cm', symbol: 'cm', name: '厘米',        factor: 10 },
+            { id: 'mm', symbol: 'mm', name: '毫米',        factor: 1 }
+          ],
+          defaultUnit: 'm',
+          formula: '<strong>长度进率口诀</strong>1 km = 1000 m · 1 m = 100 cm · 1 cm = 10 mm<br>大单位换小单位用「×」，小单位换大单位用「÷」。',
+          compound(baseMm) {
+            if (!Number.isFinite(baseMm) || baseMm <= 0) return '';
+            if (baseMm >= 1000000) {
+              const km = Math.floor(baseMm / 1000000);
+              const remM = (baseMm - km * 1000000) / 1000;
+              if (remM > 0) return `${km} km ${formatCleanNum(remM)} m`;
+            } else if (baseMm >= 1000) {
+              const m = Math.floor(baseMm / 1000);
+              const remCm = (baseMm - m * 1000) / 10;
+              if (remCm > 0) return `${m} m ${formatCleanNum(remCm)} cm`;
+            } else if (baseMm >= 10) {
+              const cm = Math.floor(baseMm / 10);
+              const remMm = baseMm - cm * 10;
+              if (remMm > 0) return `${cm} cm ${formatCleanNum(remMm)} mm`;
+            }
+            return '';
+          }
+        },
+        mass: {
+          units: [
+            { id: 'kg', symbol: 'kg', name: '公斤 / 千克', factor: 1000 },
+            { id: 'g',  symbol: 'g',  name: '克',          factor: 1 }
+          ],
+          defaultUnit: 'kg',
+          formula: '<strong>质量进率口诀</strong>1 kg = 1000 g · 0.5 kg = 500 g · ¼ kg = 250 g · ¾ kg = 750 g',
+          compound(baseG) {
+            if (!Number.isFinite(baseG) || baseG < 1000) return '';
+            const kg = Math.floor(baseG / 1000);
+            const remG = baseG - kg * 1000;
+            return remG > 0 ? `${kg} kg ${formatCleanNum(remG)} g` : '';
+          }
+        },
+        volume: {
+          units: [
+            { id: 'l',  symbol: 'l',  name: '升 (Litre)',  factor: 1000 },
+            { id: 'ml', symbol: 'ml', name: '毫升',        factor: 1 }
+          ],
+          defaultUnit: 'l',
+          formula: '<strong>液体体积进率口诀</strong>1 l = 1000 ml · 0.5 l = 500 ml · ¼ l = 250 ml · ¾ l = 750 ml',
+          compound(baseMl) {
+            if (!Number.isFinite(baseMl) || baseMl < 1000) return '';
+            const l = Math.floor(baseMl / 1000);
+            const remMl = baseMl - l * 1000;
+            return remMl > 0 ? `${l} l ${formatCleanNum(remMl)} ml` : '';
+          }
+        },
+        time: {
+          units: [
+            { id: 'day', symbol: '天',   name: '日 (Day)',     factor: 86400 },
+            { id: 'hr',  symbol: '小时', name: '时 (Hour)',    factor: 3600 },
+            { id: 'min', symbol: '分钟', name: '分 (Minute)',  factor: 60 },
+            { id: 'sec', symbol: '秒',   name: '秒 (Second)',  factor: 1 }
+          ],
+          defaultUnit: 'hr',
+          formula: '<strong>时间进率口诀</strong>1 天 = 24 小时 · 1 小时 = 60 分钟 · 1 分钟 = 60 秒<br>注意：时间是 60 进位和 24 进位，不是 100 进位哦！',
+          compound(baseSec) {
+            if (!Number.isFinite(baseSec) || baseSec < 60) return '';
+            let rem = Math.round(baseSec * 1000) / 1000;
+            const d = Math.floor(rem / 86400); rem -= d * 86400;
+            const h = Math.floor(rem / 3600);  rem -= h * 3600;
+            const m = Math.floor(rem / 60);    rem -= m * 60;
+            const parts = [];
+            if (d > 0) parts.push(`${d} 天`);
+            if (h > 0) parts.push(`${h} 小时`);
+            if (m > 0) parts.push(`${m} 分钟`);
+            if (rem > 0.001) parts.push(`${formatCleanNum(rem)} 秒`);
+            return parts.length >= 2 ? parts.join(' ') : '';
+          }
+        }
+      };
+
+      let currentUnitCat = 'length';
+      let lastFocusedUnitId = 'm';
+      const unitInputsContainer = document.getElementById('unit-inputs-container');
+      const unitCompoundBox = document.getElementById('unit-compound-box');
+      const unitCompoundText = document.getElementById('unit-compound-text');
+      const unitFormulaBox = document.getElementById('unit-formula-box');
+      const unitCatBtns = document.querySelectorAll('[data-unit-cat]');
+
+      function renderUnitCategory(catKey) {
+        currentUnitCat = catKey;
+        const cfg = UNIT_CATEGORIES[catKey];
+        lastFocusedUnitId = cfg.defaultUnit;
+
+        unitCatBtns.forEach(b => {
+          const act = b.dataset.unitCat === catKey;
+          b.classList.toggle('active', act);
+          b.setAttribute('aria-selected', String(act));
+        });
+
+        unitInputsContainer.innerHTML = '';
+        cfg.units.forEach(u => {
+          const row = document.createElement('div');
+          row.className = 'unit-row';
+
+          const meta = document.createElement('label');
+          meta.className = 'unit-meta';
+          meta.setAttribute('for', `unit-in-${u.id}`);
+          meta.innerHTML = `<div class="unit-symbol">${u.symbol}</div><div class="unit-name">${u.name}</div>`;
+
+          const input = document.createElement('input');
+          input.type = 'text';
+          input.inputMode = 'decimal';
+          input.id = `unit-in-${u.id}`;
+          input.className = 'unit-input tabular';
+          input.placeholder = '0';
+          input.dataset.unitId = u.id;
+          input.autocomplete = 'off';
+
+          input.addEventListener('focus', () => {
+            lastFocusedUnitId = u.id;
+          });
+
+          input.addEventListener('input', () => {
+            lastFocusedUnitId = u.id;
+            syncUnitsFrom(u.id, input.value);
+          });
+
+          row.appendChild(meta);
+          row.appendChild(input);
+          unitInputsContainer.appendChild(row);
+        });
+
+        unitFormulaBox.innerHTML = cfg.formula;
+        unitCompoundBox.style.display = 'none';
+      }
+
+      function syncUnitsFrom(sourceId, rawStr) {
+        const cfg = UNIT_CATEGORIES[currentUnitCat];
+        const cleanStr = String(rawStr).replace(/[^0-9.]/g, '');
+        const inputs = unitInputsContainer.querySelectorAll('.unit-input');
+
+        if (!cleanStr || cleanStr === '.') {
+          inputs.forEach(inp => {
+            if (inp.dataset.unitId !== sourceId) inp.value = '';
+          });
+          unitCompoundBox.style.display = 'none';
+          return;
+        }
+
+        const val = parseFloat(cleanStr);
+        if (!Number.isFinite(val)) return;
+
+        const srcUnit = cfg.units.find(u => u.id === sourceId);
+        if (!srcUnit) return;
+
+        const baseVal = val * srcUnit.factor;
+        inputs.forEach(inp => {
+          if (inp.dataset.unitId === sourceId) return;
+          const targetUnit = cfg.units.find(u => u.id === inp.dataset.unitId);
+          if (targetUnit) {
+            inp.value = formatCleanNum(baseVal / targetUnit.factor);
+          }
+        });
+
+        const comp = cfg.compound(baseVal);
+        if (comp) {
+          unitCompoundText.textContent = comp;
+          unitCompoundBox.style.display = 'flex';
+        } else {
+          unitCompoundBox.style.display = 'none';
+        }
+      }
+
+      unitCatBtns.forEach(btn => {
+        btn.addEventListener('click', () => renderUnitCategory(btn.dataset.unitCat));
+      });
+
+      document.getElementById('btn-unit-clear').addEventListener('click', () => {
+        unitInputsContainer.querySelectorAll('.unit-input').forEach(inp => { inp.value = ''; });
+        unitCompoundBox.style.display = 'none';
+      });
+
+      document.querySelectorAll('[data-quick-num]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.quickNum;
+          const targetInput = document.getElementById(`unit-in-${lastFocusedUnitId}`) || unitInputsContainer.querySelector('.unit-input');
+          if (targetInput) {
+            targetInput.value = val;
+            syncUnitsFrom(targetInput.dataset.unitId, val);
+          }
+        });
+      });
+
+      renderUnitCategory('length');
+
+      /* ======================================================================
+         9. MODULE 6A: Touch Scratchpad (High-DPI Vector Stroke Canvas)
+         ====================================================================== */
+      const scratchSubBtns = document.querySelectorAll('#scratch-sub-tabs .segmented-btn');
+      const panelPad = document.getElementById('panel-pad');
+      const panelMath = document.getElementById('panel-math');
+
+      scratchSubBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const sub = btn.dataset.sub;
+          scratchSubBtns.forEach(b => {
+            const act = b.dataset.sub === sub;
+            b.classList.toggle('active', act);
+            b.setAttribute('aria-selected', String(act));
+          });
+          panelPad.classList.toggle('active', sub === 'pad');
+          panelMath.classList.toggle('active', sub === 'math');
+          if (sub === 'pad') requestAnimationFrame(resizeScratchCanvas);
+        });
+      });
+
+      const canvasStage = document.getElementById('canvas-stage');
+      const canvas = document.getElementById('scratch-canvas');
+      const ctx = canvas.getContext('2d');
+
+      const penWidths = [
+        { label: '细', size: 2.2 },
+        { label: '中', size: 4.0 },
+        { label: '粗', size: 7.0 }
+      ];
+      let penWidthIdx = 1;
+      let activePenTool = 'ink'; // 'ink' | 'red' | 'blue' | 'eraser'
+      let strokes = []; // [{ tool, width, points: [{x,y}] }]
+      let activeStroke = null;
+      let canvasCssW = 360;
+      let canvasCssH = 360;
+
+      function getStrokeColor(tool) {
+        if (tool === 'red') return '#C93B3B';
+        if (tool === 'blue') return '#2663B8';
+        return currentTheme === 'dark' ? '#ECEBE3' : '#232826';
+      }
+
+      function drawSingleStroke(s) {
+        if (!s.points.length) return;
+        ctx.save();
+        if (s.tool === 'eraser') {
+          ctx.globalCompositeOperation = 'destination-out';
+          ctx.strokeStyle = 'rgba(0,0,0,1)';
+          ctx.lineWidth = s.width * 4.2;
+        } else {
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.strokeStyle = getStrokeColor(s.tool);
+          ctx.lineWidth = s.width;
+        }
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.beginPath();
+
+        if (s.points.length === 1) {
+          const p = s.points[0];
+          ctx.arc(p.x, p.y, ctx.lineWidth / 2, 0, Math.PI * 2);
+          ctx.fillStyle = s.tool === 'eraser' ? 'rgba(0,0,0,1)' : ctx.strokeStyle;
+          ctx.fill();
+        } else {
+          ctx.moveTo(s.points[0].x, s.points[0].y);
+          for (let i = 1; i < s.points.length - 1; i++) {
+            const midX = (s.points[i].x + s.points[i + 1].x) / 2;
+            const midY = (s.points[i].y + s.points[i + 1].y) / 2;
+            ctx.quadraticCurveTo(s.points[i].x, s.points[i].y, midX, midY);
+          }
+          const last = s.points[s.points.length - 1];
+          ctx.lineTo(last.x, last.y);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      function redrawScratchCanvas() {
+        ctx.clearRect(0, 0, canvasCssW, canvasCssH);
+        strokes.forEach(drawSingleStroke);
+      }
+
+      function resizeScratchCanvas() {
+        const rect = canvasStage.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 3);
+        canvasCssW = rect.width;
+        canvasCssH = rect.height;
+        canvas.width = Math.round(rect.width * dpr);
+        canvas.height = Math.round(rect.height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        redrawScratchCanvas();
+      }
+
+      redrawCanvasRef = redrawScratchCanvas;
+      resizeCanvasRef = resizeScratchCanvas;
+      window.addEventListener('resize', () => {
+        if (currentView === 'scratch') resizeScratchCanvas();
+      });
+
+      function getCanvasPoint(e) {
+        const rect = canvas.getBoundingClientRect();
+        return {
+          x: e.clientX - rect.left,
+          y: e.clientY - rect.top
+        };
+      }
+
+      canvas.addEventListener('pointerdown', e => {
+        e.preventDefault();
+        canvas.setPointerCapture(e.pointerId);
+        const pt = getCanvasPoint(e);
+        activeStroke = {
+          tool: activePenTool,
+          width: penWidths[penWidthIdx].size,
+          points: [pt]
+        };
+        strokes.push(activeStroke);
+        drawSingleStroke(activeStroke);
+      });
+
+      canvas.addEventListener('pointermove', e => {
+        if (!activeStroke) return;
+        e.preventDefault();
+        const pt = getCanvasPoint(e);
+        const prev = activeStroke.points[activeStroke.points.length - 1];
+        const dx = pt.x - prev.x;
+        const dy = pt.y - prev.y;
+        if (dx * dx + dy * dy < 2.5) return;
+        activeStroke.points.push(pt);
+        redrawScratchCanvas();
+      });
+
+      const endStroke = () => { activeStroke = null; };
+      canvas.addEventListener('pointerup', endStroke);
+      canvas.addEventListener('pointercancel', endStroke);
+
+      document.querySelectorAll('[data-pen-tool]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activePenTool = btn.dataset.penTool;
+          document.querySelectorAll('[data-pen-tool]').forEach(b => {
+            b.classList.toggle('active', b.dataset.penTool === activePenTool);
+          });
+        });
+      });
+
+      document.getElementById('btn-pad-undo').addEventListener('click', () => {
+        if (!strokes.length) return;
+        strokes.pop();
+        redrawScratchCanvas();
+      });
+
+      document.getElementById('btn-pad-clear').addEventListener('click', () => {
+        if (!strokes.length) return;
+        strokes = [];
+        redrawScratchCanvas();
+        showToast('草稿纸已清空');
+      });
+
+      const padBgBtns = document.querySelectorAll('[data-pad-bg]');
+      padBgBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const bg = btn.dataset.padBg;
+          padBgBtns.forEach(b => b.classList.toggle('active', b.dataset.padBg === bg));
+          canvasStage.classList.remove('bg-grid', 'bg-tianzi');
+          if (bg === 'grid') canvasStage.classList.add('bg-grid');
+          if (bg === 'tianzi') canvasStage.classList.add('bg-tianzi');
+        });
+      });
+
+      const btnPadWidth = document.getElementById('btn-pad-width');
+      btnPadWidth.addEventListener('click', () => {
+        penWidthIdx = (penWidthIdx + 1) % penWidths.length;
+        btnPadWidth.textContent = `笔粗：${penWidths[penWidthIdx].label}`;
+      });
+
+      /* ======================================================================
+         10. MODULE 6B: 2-Minute Quick Math Challenge
+         ====================================================================== */
+      const MATH_DURATION_MS = 120 * 1000;
+      let mathBest = loadJSON(KEYS.mathBest, { bestScore: 0, bestCombo: 0 });
+      let mathMode = 'mixed'; // 'mixed' | 'times' | 'challenge'
+
+      const mathGame = {
+        active: false,
+        endAt: 0,
+        timerId: null,
+        score: 0,
+        combo: 0,
+        maxCombo: 0,
+        correct: 0,
+        total: 0,
+        currentQ: null,
+        inputStr: '',
+        mistakes: []
+      };
+
+      const mathBestBadge = document.getElementById('math-best-badge');
+      const wMathPreview = document.getElementById('w-math-preview');
+      const mathModeBtns = document.querySelectorAll('[data-math-mode]');
+      const mathTimeVal = document.getElementById('math-time-val');
+      const mathScoreVal = document.getElementById('math-score-val');
+      const mathComboVal = document.getElementById('math-combo-val');
+      const mathTimerFill = document.getElementById('math-timer-fill');
+      const mathStage = document.getElementById('math-stage');
+      const mathIdleView = document.getElementById('math-idle-view');
+      const mathActiveView = document.getElementById('math-active-view');
+      const mathResultView = document.getElementById('math-result-view');
+      const mathPadWrap = document.getElementById('math-pad-wrap');
+      const mathQuestionText = document.getElementById('math-question-text');
+      const mathAnswerSlot = document.getElementById('math-answer-slot');
+      const mathFeedback = document.getElementById('math-feedback');
+      const mathResultStats = document.getElementById('math-result-stats');
+      const mathMistakesWrap = document.getElementById('math-mistakes-wrap');
+      const mathMistakesList = document.getElementById('math-mistakes-list');
+
+      function updateMathBestUI() {
+        mathBestBadge.textContent = `最高 ${mathBest.bestScore} 分`;
+        wMathPreview.textContent = `方格/田字格手写演算 · 速算最高 ${mathBest.bestScore} 分`;
+      }
+      updateMathBestUI();
+
+      function randInt(min, max) {
+        return Math.floor(Math.random() * (max - min + 1)) + min;
+      }
+
+      function generateMathQuestion() {
+        if (mathMode === 'times') {
+          const a = randInt(2, 9);
+          const b = randInt(2, 9);
+          if (Math.random() < 0.72) {
+            return { text: `${a} × ${b} = ?`, ans: a * b, full: `${a} × ${b} = ${a * b}` };
+          }
+          const prod = a * b;
+          return { text: `${prod} ÷ ${a} = ?`, ans: b, full: `${prod} ÷ ${a} = ${b}` };
+        }
+
+        if (mathMode === 'challenge') {
+          const pick = randInt(1, 4);
+          if (pick === 1) {
+            const a = randInt(25, 185);
+            const b = randInt(16, 95);
+            return { text: `${a} + ${b} = ?`, ans: a + b, full: `${a} + ${b} = ${a + b}` };
+          }
+          if (pick === 2) {
+            const a = randInt(60, 220);
+            const b = randInt(18, a - 12);
+            return { text: `${a} − ${b} = ?`, ans: a - b, full: `${a} − ${b} = ${a - b}` };
+          }
+          if (pick === 3) {
+            const a = randInt(11, 24);
+            const b = randInt(3, 9);
+            return { text: `${a} × ${b} = ?`, ans: a * b, full: `${a} × ${b} = ${a * b}` };
+          }
+          const b = randInt(3, 12);
+          const q = randInt(6, 18);
+          const a = b * q;
+          return { text: `${a} ÷ ${b} = ?`, ans: q, full: `${a} ÷ ${b} = ${q}` };
+        }
+
+        // Mixed standard SJKC 4-6 warmup
+        const pick = randInt(1, 4);
+        if (pick === 1) {
+          const a = randInt(12, 85);
+          const b = randInt(9, 65);
+          return { text: `${a} + ${b} = ?`, ans: a + b, full: `${a} + ${b} = ${a + b}` };
+        }
+        if (pick === 2) {
+          const a = randInt(30, 99);
+          const b = randInt(8, a - 5);
+          return { text: `${a} − ${b} = ?`, ans: a - b, full: `${a} − ${b} = ${a - b}` };
+        }
+        if (pick === 3) {
+          const a = randInt(2, 12);
+          const b = randInt(2, 9);
+          return { text: `${a} × ${b} = ?`, ans: a * b, full: `${a} × ${b} = ${a * b}` };
+        }
+        const b = randInt(2, 9);
+        const q = randInt(2, 12);
+        const a = b * q;
+        return { text: `${a} ÷ ${b} = ?`, ans: q, full: `${a} ÷ ${b} = ${q}` };
+      }
+
+      function nextMathQuestion() {
+        mathGame.currentQ = generateMathQuestion();
+        mathGame.inputStr = '';
+        mathQuestionText.textContent = mathGame.currentQ.text;
+        mathAnswerSlot.textContent = '?';
+      }
+
+      function renderMathHud() {
+        const left = mathGame.active ? Math.max(0, mathGame.endAt - Date.now()) : MATH_DURATION_MS;
+        mathTimeVal.textContent = formatMMSS(left);
+        mathTimerFill.style.width = `${Math.round((left / MATH_DURATION_MS) * 100)}%`;
+        mathScoreVal.textContent = String(mathGame.score);
+        mathComboVal.textContent = mathGame.combo >= 3 ? `${mathGame.combo} 连击` : String(mathGame.combo);
+      }
+
+      function startMathGame() {
+        ensureAudioCtx();
+        mathGame.active = true;
+        mathGame.endAt = Date.now() + MATH_DURATION_MS;
+        mathGame.score = 0;
+        mathGame.combo = 0;
+        mathGame.maxCombo = 0;
+        mathGame.correct = 0;
+        mathGame.total = 0;
+        mathGame.mistakes = [];
+
+        mathIdleView.style.display = 'none';
+        mathResultView.style.display = 'none';
+        mathActiveView.style.display = '';
+        mathPadWrap.style.display = '';
+        mathFeedback.textContent = '';
+        mathFeedback.className = 'math-feedback';
+        mathStage.classList.remove('flash-ok', 'flash-err');
+
+        nextMathQuestion();
+        renderMathHud();
+
+        clearInterval(mathGame.timerId);
+        mathGame.timerId = setInterval(() => {
+          const left = mathGame.endAt - Date.now();
+          if (left <= 0) {
+            finishMathGame();
+          } else {
+            renderMathHud();
+          }
+        }, 200);
+      }
+
+      function finishMathGame() {
+        clearInterval(mathGame.timerId);
+        mathGame.timerId = null;
+        mathGame.active = false;
+        mathTimeVal.textContent = '00:00';
+        mathTimerFill.style.width = '0%';
+
+        let isNewRecord = false;
+        if (mathGame.score > mathBest.bestScore) {
+          mathBest.bestScore = mathGame.score;
+          isNewRecord = true;
+        }
+        if (mathGame.maxCombo > mathBest.bestCombo) {
+          mathBest.bestCombo = mathGame.maxCombo;
+        }
+        saveJSON(KEYS.mathBest, mathBest);
+        updateMathBestUI();
+        Sound.timerDone();
+
+        mathActiveView.style.display = 'none';
+        mathPadWrap.style.display = 'none';
+        mathResultView.style.display = '';
+        mathStage.classList.remove('flash-ok', 'flash-err');
+
+        const acc = mathGame.total > 0 ? Math.round((mathGame.correct / mathGame.total) * 100) : 0;
+        document.getElementById('math-result-title').textContent = isNewRecord ? '新纪录！速算热身完成' : '速算热身完成！';
+        mathResultStats.textContent = `得分 ${mathGame.score} 分 · 答对 ${mathGame.correct}/${mathGame.total} 题（正确率 ${acc}%）· 最高连击 ${mathGame.maxCombo}`;
+
+        if (mathGame.mistakes.length > 0) {
+          mathMistakesWrap.style.display = '';
+          mathMistakesList.innerHTML = '';
+          mathGame.mistakes.slice(0, 8).forEach(m => {
+            const li = document.createElement('li');
+            li.className = 'mistake-item';
+            li.innerHTML = `<span>${m.full}</span><span>你填了 ${m.user}</span>`;
+            mathMistakesList.appendChild(li);
+          });
+        } else {
+          mathMistakesWrap.style.display = 'none';
+        }
+      }
+
+      function submitMathAnswer() {
+        if (!mathGame.active || !mathGame.inputStr) return;
+        const userNum = parseInt(mathGame.inputStr, 10);
+        const q = mathGame.currentQ;
+        mathGame.total += 1;
+
+        mathStage.classList.remove('flash-ok', 'flash-err');
+        void mathStage.offsetWidth;
+
+        if (userNum === q.ans) {
+          mathGame.correct += 1;
+          mathGame.combo += 1;
+          if (mathGame.combo > mathGame.maxCombo) mathGame.maxCombo = mathGame.combo;
+          const pts = 10 + Math.min(mathGame.combo - 1, 10) * 2;
+          mathGame.score += pts;
+          Sound.mathCorrect(mathGame.combo);
+          mathStage.classList.add('flash-ok');
+          mathFeedback.className = 'math-feedback ok';
+          mathFeedback.textContent = mathGame.combo >= 3
+            ? `答对了！+${pts} 分（${mathGame.combo} 连击！）`
+            : `答对了！+${pts} 分`;
+        } else {
+          mathGame.combo = 0;
+          mathGame.mistakes.push({ full: q.full, user: userNum });
+          Sound.mathWrong();
+          mathStage.classList.add('flash-err');
+          mathFeedback.className = 'math-feedback err';
+          mathFeedback.textContent = `正确答案：${q.full}`;
+        }
+
+        renderMathHud();
+        nextMathQuestion();
+      }
+
+      function handleMathKey(key) {
+        if (!mathGame.active) return;
+        if (key === 'del') {
+          mathGame.inputStr = mathGame.inputStr.slice(0, -1);
+          mathAnswerSlot.textContent = mathGame.inputStr || '?';
+        } else if (key === 'go') {
+          submitMathAnswer();
+        } else if (/^[0-9]$/.test(key)) {
+          if (mathGame.inputStr.length < 5) {
+            mathGame.inputStr += key;
+            mathAnswerSlot.textContent = mathGame.inputStr;
+          }
+        }
+      }
+
+      mathModeBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (mathGame.active) {
+            showToast('请先结束当前局再切换模式');
+            return;
+          }
+          mathMode = btn.dataset.mathMode;
+          mathModeBtns.forEach(b => b.classList.toggle('active', b.dataset.mathMode === mathMode));
+        });
+      });
+
+      document.getElementById('btn-math-start').addEventListener('click', startMathGame);
+      document.getElementById('btn-math-restart').addEventListener('click', startMathGame);
+      document.getElementById('btn-math-stop').addEventListener('click', finishMathGame);
+
+      document.querySelectorAll('[data-mkey]').forEach(btn => {
+        btn.addEventListener('click', () => handleMathKey(btn.dataset.mkey));
+      });
+
+      /* ======================================================================
+         11. Keyboard Shortcuts (Desktop & Tablet Hardware Keyboard Friendly)
+         ====================================================================== */
+      document.addEventListener('keydown', e => {
+        const tag = document.activeElement && document.activeElement.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA') {
+          if (e.key === 'Escape' && reportModal.classList.contains('open')) closeModal();
+          return;
+        }
+        if (e.key === 'Escape' && reportModal.classList.contains('open')) {
+          closeModal();
+          return;
+        }
+        if (currentView === 'calc') {
+          if (/^[0-9.()%+]$/.test(e.key)) { e.preventDefault(); calcInputVal(e.key); }
+          else if (e.key === '-') { e.preventDefault(); calcInputVal('-'); }
+          else if (e.key === '*') { e.preventDefault(); calcInputVal('×'); }
+          else if (e.key === '/') { e.preventDefault(); calcInputVal('÷'); }
+          else if (e.key === 'Enter' || e.key === '=') { e.preventDefault(); calcEquals(); }
+          else if (e.key === 'Backspace') { e.preventDefault(); calcExpr = calcExpr.slice(0, -1); calcJustEvaluated = false; renderCalc(); }
+          else if (e.key === 'Escape') { e.preventDefault(); calcExpr = ''; calcJustEvaluated = false; renderCalc(); }
+        } else if (currentView === 'scratch' && mathGame.active) {
+          if (/^[0-9]$/.test(e.key)) { e.preventDefault(); handleMathKey(e.key); }
+          else if (e.key === 'Backspace') { e.preventDefault(); handleMathKey('del'); }
+          else if (e.key === 'Enter') { e.preventDefault(); handleMathKey('go'); }
+        }
+      });
+
+    })();
+  </script>
+</body>
+</html>
